@@ -45,7 +45,7 @@ require('lazy').setup('plugins', opts)
 
 In this folder are the core options and settings for Neovim, like *autocommands*, *usercommands*, *keymaps* and *options*.
 
-This folder has to be required in the `./init.lua` file.
+The files in this folder has to be required in the `./init.lua` file.
 
 ```lua
 require('core.options')
