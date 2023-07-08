@@ -4,18 +4,31 @@
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
-| kj | Fast exit from insert mode | **i** |
+| `kj` | Fast exit from insert mode | **i** |
 
 ## Search
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
-| \<Leader\>s | Search forward like / | **n** |
-| \<Leader\>S | Search backwards like ? | **n** |
-| \<Leader\>R | Search and replace word under the cursor | **n** |
-| \<Leader\>/ | Search and replace in visual selection | **x** |
+| `<Leader>s` | Search forward like / | **n** |
+| `<Leader>S` | Search backwards like ? | **n** |
+| `<Leader>R` | Search and replace word under the cursor | **n** |
+| `<Leader>/` | Search and replace in visual selection | **x** |
 
 ## Spelling
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
-| \<C-l\> | For correcting a word in insert mode | **i** |
+| `<C-l>` | For correcting a word in insert mode | **i** |
+
+## Buffers
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Space>bd` | Delete Buffer | **n** |
+
+## Resize split panes
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<M-UP>` | Resize split pane up | **n** |
+| `<M-DOWN>` | Resize split pane down | **n** |
+| `<M-LEFT>` | Resize split pane left | **n** |
+| `<M-DOWN>` | Resize split pane right | **n** |
