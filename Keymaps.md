@@ -70,3 +70,12 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `<Leader>fn` | Add new file | **n** |
+
+# Plugin related Keymaps
+
+## bufferline.nvim
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<S-LEFT>` | Go to the previous buffer | **n** |
+| `<S-RIGHT>` | Go to the next buffer | **n** |
