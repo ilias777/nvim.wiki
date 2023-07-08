@@ -47,6 +47,8 @@ In this folder are the core options and settings for Neovim, like *autocommands*
 
 The files in this folder has to be required in the `./init.lua` file.
 
+Again, before lazy.nvim loads the plugins.
+
 ```lua
 require('core.options')
 require('core.keymaps')
