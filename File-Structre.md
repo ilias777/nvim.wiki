@@ -58,6 +58,6 @@ require('core.usercommands')
 
 All the plugins come in this folder as `.lua` files.
 
-You can put your plugins all in one file (`./lua/plugins/init.lua`) or create a new `./lua/plugins/**.lua` file in this directory with the plugin name.
+You can put your plugins all in one file (`./lua/plugins/init.lua`) or create a new `./lua/plugins/<plugin_name>.lua` file in this directory with the plugin name.
 
 Then you have to install the plugin with lazy.nvim.
