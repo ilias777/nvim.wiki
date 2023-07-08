@@ -48,8 +48,8 @@ Fix misspelling word and don't leave insert mode.
 | --- | --- | --- |
 | `<C-k>` | Move line up | **n** |
 | `<C-j>` | Move line down | **n** |
-| `<C-K>` | Move multiple lines up in visual selection  | **v** |
-| `<C-J>` | Move multiple lines down in visual selection | **v** |
+| `<C-k>` | Move multiple lines up in visual selection  | **v** |
+| `<C-j>` | Move multiple lines down in visual selection | **v** |
 
 ## Indent lines in visual selection
 
