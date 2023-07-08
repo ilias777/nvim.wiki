@@ -84,4 +84,4 @@ Fix misspelling word and don't leave insert mode.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
-| `vm` | Go to the previous buffer | **o**, **x** |
+| `vm` | Go to the previous buffer | **o, x** |
