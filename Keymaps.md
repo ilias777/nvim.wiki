@@ -105,6 +105,20 @@ Fix misspelling word and don't leave insert mode.
 | `gcO` | Add comment above | **n** |
 | `gcA` | Add comment in the end of the line | **n** |
 
+## [comment-box.nvim](https://github.com/LudoPinelli/comment-box.nvim)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>cb` | Comment Box | **n** |
+| `<Leader>cc` | Comment Box Catalog | **n** |
+
+## [comment-frame](https://github.com/s1n7ax/nvim-comment-frame)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>cf` | Single Comment Frame | **n** |
+| `<Leader>cm` | Multi Comment Frame | **n** |
+
 ## Git ([neogit](https://github.com/NeogitOrg/neogit) - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) - [diffview.nvim](https://github.com/sindrets/diffview.nvim))
 
 | Keystrokes | Descpription | Mode |
