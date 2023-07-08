@@ -126,6 +126,17 @@ Fix misspelling word and don't leave insert mode.
 | `<leader>td` | Git Toggle deleted lines | **n** |
 | `vih` | Visual Select Hunk | **n** |
 
+## [hop.nvim](https://github.com/phaazon/hop.nvim)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>a` | Hop Word | **n** |
+| `<Leader>ha` | Hop Anywhere | **n** |
+| `<Leader>hl` | Hop Line | **n** |
+| `<Leader>h1` | Hop 1 Char | **n** |
+| `<Leader>h2` | Hop 2 Chars | **n** |
+| `<Leader>hv` | Hop Vertical | **n** |
+
 ## [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 | Keystrokes | Descpription | Mode |
