@@ -18,7 +18,7 @@
 ├── snippets
 │   ├── javaspript.lua
 │   └── lua.lua
-├── ftpplugin
+├── ftplugin
 │   └── java.lua
 │── init.lua
 └── cheatsheet.txt
@@ -75,4 +75,6 @@ Here are all the snippets for different filetypes, that [CMP](https://github.com
 
 See this great [YouTube - Video](https://youtu.be/ub0REXjhpmk) how to use LuaSnip.
 
-## `./lua/ftpplugin/` Folder
+## `./lua/ftplugin/` Folder
+
+In this folder are the configuration to work with `*.java` files.
