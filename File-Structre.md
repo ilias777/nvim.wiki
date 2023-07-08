@@ -8,9 +8,11 @@
 │   │   ├── lusercommands.lua
 │   │   └── options.lua
 │   └── plugins
-│       ├── plugin1.lua
+│       ├── init.lua
+│       ├── plugin_1.lua
+│       ├── plugin_2.lua
 │       ├── **
-│       └── plugin2.lua
+│       └── plugin_xx.lua
 ├── snippets
 │   ├── javaspript.lua
 │   └── lua.lua
