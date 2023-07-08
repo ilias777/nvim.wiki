@@ -79,6 +79,19 @@ Fix misspelling word and don't leave insert mode.
 | --- | --- | --- |
 | `<S-LEFT>` | Go to the previous buffer | **n** |
 | `<S-RIGHT>` | Go to the next buffer | **n** |
+| `<Space>bp` | Pin Buffer | **n** |
+| `<Space>bk` | Pick Buffer | **n** |
+| `<Space>b<left>` | Move Buffer to the left | **n** |
+| '<Space>b<right>' | Move Buffer to the right | **n** |
+| '<Space>b1' | Go to Buffer 1 | **n** |
+| '<Space>b2' | Go to Buffer 2 | **n** |
+| '<Space>b3' | Go to Buffer 3 | **n** |
+| '<Space>b4' | Go to Buffer 4 | **n** |
+| '<Space>b5' | Go to Buffer 5 | **n** |
+| '<Space>b6' | Go to Buffer 6 | **n** |
+| '<Space>b7' | Go to Buffer 7 | **n** |
+| '<Space>b8' | Go to Buffer 8 | **n** |
+| '<Space>b9' | Go to Buffer 9 | **n** |
 
 ## lazy.nvim
 
