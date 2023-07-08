@@ -145,6 +145,20 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
+## [LSP](https://github.com/neovim/nvim-lspconfig)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Space>d` | Open Diagnostic Window | **n** |
+| `<Space><LEFT>` | Previous Diagnostic | **n** |
+| `<Space><RIGHT>` | Next Diagnostic | **n** |
+| `<Space>q` | Send Diagnostic to Locallist | **n** |
+| `<Space>q` | Send Diagnostic to Locallist | **n** |
+| `<Space>q` | Send Diagnostic to Locallist | **n** |
+| `<Space>q` | Send Diagnostic to Locallist | **n** |
+| `<Space>q` | Send Diagnostic to Locallist | **n** |
+| `<Space>q` | Send Diagnostic to Locallist | **n** |
+
 ## [noice.nvim](https://github.com/folke/noice.nvim)
 
 | Keystrokes | Descpription | Mode |
