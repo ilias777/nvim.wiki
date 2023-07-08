@@ -26,7 +26,7 @@
 
 # Understanding the file tree
 
-## `./init.lua`
+## ./init.lua
 
 Main file is `init.lua` in the root directory.
 In this file is the code to bootstrap lazy.nvim.
