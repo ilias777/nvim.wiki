@@ -71,4 +71,4 @@ Then you have to install the plugin with Lazy.nvim.
 
 ## `./lua/snippets/` Folder
 
-Here are all the snippets for different filetypes that CMP can load. 
+Here are all the snippets for different filetypes, that [CMP](https://github.com/hrsh7th/nvim-cmp) can load with [Luasnip](https://github.com/L3MON4D3/LuaSnip). 
