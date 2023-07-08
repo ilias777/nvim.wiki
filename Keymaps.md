@@ -49,7 +49,7 @@ Fix misspelling word and don't leave insert mode.
 | `<C-k>` | Resize split pane up | **n** |
 | `<C-j>` | Resize split pane down | **n** |
 | `<C-K>` | Resize split pane left | **n** |
-| `<C-K>` | Resize split pane right | **n** |
+| `<C-J>` | Resize split pane right | **n** |
 
 ## Indent lines in visual selection
 
