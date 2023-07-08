@@ -145,7 +145,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-## [LSP](https://github.com/neovim/nvim-lspconfig)
+## LSP - [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
