@@ -101,12 +101,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-## nvim-treehopper
-
-| Keystrokes | Descpription | Mode |
-| --- | --- | --- |
-| `vm` | Go to the previous buffer | **n**, **o**, **x** |
-
 ## noice.nvim
 
 | Keystrokes | Descpription | Mode |
@@ -115,3 +109,9 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>nd` | Noice Dismiss | **n** |
 | `<Space>nl` | Noice Last | **n** |
 | `<Space>nt` | Noice Telescope | **n** |
+
+## nvim-treehopper
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `vm` | Go to the previous buffer | **n**, **o**, **x** |
