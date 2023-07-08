@@ -78,3 +78,7 @@ See this great [YouTube - Video](https://youtu.be/ub0REXjhpmk) how to use LuaSni
 ## `./lua/ftplugin/` Folder
 
 In this folder are the configuration to work with `*.java` files.
+
+## `./cheatsheet.txt` File
+
+This file is for the [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim) plugin.
