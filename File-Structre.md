@@ -4,8 +4,8 @@
 ├── lua
 │   ├── core
 │   │   ├── autocommands.lua
+│   │   ├── usercommands.lua
 │   │   ├── keymaps.lua
-│   │   ├── lusercommands.lua
 │   │   └── options.lua
 │   └── plugins
 │       ├── init.lua
