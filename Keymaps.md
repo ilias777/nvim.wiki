@@ -292,9 +292,9 @@ Fix misspelling word and don't leave insert mode.
 
 ## [ssr.nvim](https://github.com/cshuaimin/ssr.nvim)
 
-| Keystrokes  | Description                 | Mode         |
-| ----------- | --------------------------- | ------------ |
-| `<Leader>r` | Search and Replace with LSP | **n**, **x** |
+| Keystrokes  | Description                        | Mode         |
+| ----------- | ---------------------------------- | ------------ |
+| `<Leader>r` | Search and Replace with Treesitter | **n**, **x** |
 
 ## [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 
