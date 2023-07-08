@@ -82,3 +82,5 @@ In this folder are the configuration to work with `*.java` files.
 ## `./cheatsheet.txt` File
 
 This file is for the [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim) plugin.
+
+With this plugin, you can manage your own commands and see them using Telescope.
