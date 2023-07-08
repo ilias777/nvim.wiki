@@ -64,3 +64,9 @@ Fix misspelling word and don't leave insert mode.
 | --- | --- | --- |
 | `<Leader>o` | Open blank line below | **n** |
 | `<Leader>O` | Open blank line above | **n** |
+
+## Add a new file
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>fn` | Add new file | **n** |
