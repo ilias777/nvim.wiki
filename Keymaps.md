@@ -139,6 +139,8 @@ Fix misspelling word and don't leave insert mode.
 
 ## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
 
+Visual select region with labels.
+
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `vm` | Go to the previous buffer | **n** |
