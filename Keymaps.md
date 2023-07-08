@@ -137,6 +137,25 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>dt` | Dap Terminate | **n** |
 | `<Leader>du` | DAP UI Toggle | **n** |
 
+## [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>ff` | Find Files | **n** |
+| `<Leader>fe` | File Browser | **n** |
+| `<Leader>fg` | Find Word | **n** |
+| `<Leader>fh` | Find Help | **n** |
+| `<Leader>fb` | Find Buffers | **n** |
+| `<Leader>fu` | Find Undo | **n** |
+| `<Leader>fl` | Find Highlight | **n** |
+| `<Leader>fk` | Find Keymaps | **n** |
+| `<Leader>fd` | Find Diagnostics | **n** |
+| `<Leader>fc` | Find Commands | **n** |
+| `<Leader>fj` | Find Emoji | **n** |
+| `<Leader>fo` | Find Old Files | **n** |
+| `<Leader>fs` | Find Symbols | **n** |
+| `<Leader>fr` | List Registers | **n** |
+
 ## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
 
 Visual select region with labels.
