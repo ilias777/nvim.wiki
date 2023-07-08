@@ -106,3 +106,12 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `vm` | Go to the previous buffer | **n**, **o**, **x** |
+
+## noice.nvim
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Space>nn` | Noice Messages | **n** |
+| `<Space>nd` | Noice Dismiss | **n** |
+| `<Space>nl` | Noice Last | **n** |
+| `<Space>nt` | Noice Telescope | **n** |
