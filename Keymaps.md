@@ -93,6 +93,13 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>b8` | Go to Buffer 8 | **n** |
 | `<Space>b9` | Go to Buffer 9 | **n** |
 
+## [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Space>cs` | Cheatsheet | **v** |
+| `<Space>ce` | Cheatsheet Edit | **v** |
+
 ## [Comment.nvim](https://github.com/numToStr/Comment.nvim)
 
 | Keystrokes | Descpription | Mode |
