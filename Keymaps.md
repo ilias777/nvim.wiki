@@ -153,11 +153,20 @@ Fix misspelling word and don't leave insert mode.
 | `<Space><LEFT>` | Previous Diagnostic | **n** |
 | `<Space><RIGHT>` | Next Diagnostic | **n** |
 | `<Space>q` | Send Diagnostic to Locallist | **n** |
-| `<Space>q` | Send Diagnostic to Locallist | **n** |
-| `<Space>q` | Send Diagnostic to Locallist | **n** |
-| `<Space>q` | Send Diagnostic to Locallist | **n** |
-| `<Space>q` | Send Diagnostic to Locallist | **n** |
-| `<Space>q` | Send Diagnostic to Locallist | **n** |
+| `gD` | Go to Declaration | **n** |
+| `gd` | Go to Definition | **n** |
+| `K` | Hover | **n** |
+| `gI` | Go to Implementation | **n** |
+| `<Leader>k` | Signature Help | **n** |
+| `<Space>wa` | Add workspace folder | **n** |
+| `<Space>wr` | Remove workspace folder | **n** |
+| `<Space>wl` | List workspace folders | **n** |
+| `<Space>d` | Type Definition | **n** |
+| `<Space>rn` | Rename with LSP | **n** |
+| `<Space>ca` | Code Action LSP | **n** |
+| `gR` | Go to Reference | **n** |
+| `<Space>f` | Formatting | **n** |
+| `<Space>1f` | Range Fromatting | **n** |
 
 ## [noice.nvim](https://github.com/folke/noice.nvim)
 
