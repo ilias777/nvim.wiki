@@ -93,7 +93,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>b8` | Go to Buffer 8 | **n** |
 | `<Space>b9` | Go to Buffer 9 | **n** |
 
-## Comment.nvim
+## [Comment.nvim](https://github.com/numToStr/Comment.nvim)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Fix misspelling word and don't leave insert mode.
 | `gcO` | Add comment above | **n** |
 | `gcA` | Add comment in the end of the line | **n** |
 
-## lazy.nvim
+## [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-## noice.nvim
+## [noice.nvim](https://github.com/folke/noice.nvim)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>nl` | Noice Last | **n** |
 | `<Space>nt` | Noice Telescope | **n** |
 
-## nvim-dap
+## [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
@@ -137,7 +137,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>dt` | Dap Terminate | **n** |
 | `<Leader>du` | DAP UI Toggle | **n** |
 
-## nvim-treehopper
+## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
