@@ -265,5 +265,28 @@ Visual select region with labels.
 | `n` | Go to next word | **n** |
 | `N` | Go one word back | **n** |
 | `q` | Quit selection | **n** |
-| `<C-UP` | Create cursors up | **n** |
-| `<C-DOWN` | Create cursors down | **n** |
+| `<C-UP>` | Create cursors up | **n** |
+| `<C-DOWN>` | Create cursors down | **n** |
+
+## [yanky.nvim](https://github.com/gbprod/yanky.nvim)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>p` | Paste from yanky | **n** |
+| `y` | Yank text | **n**, **x** |
+| `p` | Put yanked text after cursor| **n**, **x** |
+| `P` | Put yanked text before cursor | **n**, **x** |
+| `gp` | Put yanked text after selection | **n**, **x** |
+| `gP` | Put yanked text before selection| **n**, **x** |
+| `<RIGHT>y` | Cycle forward through yank history | **n** |
+| `<LEFT>y` | Cycle backward through yank history | **n** |
+| `<RIGHT>p` | Put indented after cursor (linewise) | **n** |
+| `<LEFT>p` | Put indented before cursor (linewise) | **n** |
+| `<RIGHT>P` | Put indented after cursor (linewise) | **n** |
+| `<LEFT>P` | Put indented before cursor (linewise) | **n** |
+| `>p` | Put and indent right | **n** |
+| `<p` | Put and indent left | **n** |
+| `>P` | Put before and indent right | **n** |
+| `<P` | Put before and indent left | **n** |
+| `=p` | Put after applying a filter | **n** |
+| `=P` | Put before applying a filter | **n** |
