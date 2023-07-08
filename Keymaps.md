@@ -10,7 +10,7 @@ If you are in insert mode, press `kj` to exit and go to normal mode.
 
 ## Search
 
-Because my i have a german keyboard, `<Leader>s` for **search** is easier to press.
+Because my german keyboard, `<Leader>s` for **search** is easier to press.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
