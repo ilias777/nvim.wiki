@@ -122,6 +122,21 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>nl` | Noice Last | **n** |
 | `<Space>nt` | Noice Telescope | **n** |
 
+## nvim-dap
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>db` | Add Breakpoint | **n** |
+| `<Leader>dB` | Add Conditional Breakpoint | **n** |
+| `<Leader>dc` | Dap Continue | **n** |
+| `<Leader>di` | Dap Step Into | **n** |
+| `<Leader>dl` | Dap Show Log | **n** |
+| `<Leader>do` | Dap Step Over | **n** |
+| `<Leader>dr` | Dap Toggle Repl | **n** |
+| `<Leader>ds` | Dap Step Out | **n** |
+| `<Leader>dt` | Dap Terminate | **n** |
+| `<Leader>du` | DAP UI Toggle | **n** |
+
 ## nvim-treehopper
 
 | Keystrokes | Descpription | Mode |
