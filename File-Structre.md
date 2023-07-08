@@ -77,7 +77,7 @@ See this great [YouTube - Video](https://youtu.be/ub0REXjhpmk) how to use LuaSni
 
 ## `./lua/ftplugin/` Folder
 
-In this folder are the configuration to work with `*.java` files.
+In this folder is the configuration file, to work with `*.java` files in Neovim.
 
 ## `./cheatsheet.txt` File
 
