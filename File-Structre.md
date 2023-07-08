@@ -29,4 +29,7 @@
 ## ./init.lua
 
 Main file is `init.lua` in the root directory.
+
 In this file is the code to bootstrap lazy.nvim.
+
+The `mapleader` and the `localmapleader` have to be set before lazy.nvim load all the plugins. If you want, you can to change it go in this file.
