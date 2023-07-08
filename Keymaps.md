@@ -32,3 +32,11 @@
 | `<M-DOWN>` | Resize split pane down | **n** |
 | `<M-LEFT>` | Resize split pane left | **n** |
 | `<M-DOWN>` | Resize split pane right | **n** |
+
+## Move lines
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<C-k>` | Resize split pane up | **n** |
+| `<C-j>` | Resize split pane down | **n** |
+| `<C-K>` | Resize split pane left | **n** |
+| `<C-K>` | Resize split pane right | **n** |
