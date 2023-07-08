@@ -26,7 +26,7 @@
 
 # Understanding the file tree
 
-## **./init.lua** file
+## `./init.lua` file
 
 Main file is `init.lua` in the root directory.
 In this file is the code to bootstrap lazy.nvim.
@@ -35,3 +35,14 @@ The `mapleader` and the `localmapleader` have to be set before lazy.nvim load al
 If you want, you can to change it in this file.
 
 ## `./lua/core` folder
+
+In this folder are the core options and settings for Neovim, like *autocommands*, *usercommands*, *keymaps* and *options*.
+
+This folder has to be required in the `./init.lua` file.
+
+```lua
+require('core.options')
+require('core.keymaps')
+require('core.autocommands')
+require('core.usercommands')
+```
