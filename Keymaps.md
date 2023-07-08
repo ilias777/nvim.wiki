@@ -243,6 +243,12 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>xl` | Trouble Location List | **n** |
 | `<Leader>xq` | Trouble Quickfix | **n** |
 
+## [nvim-toggler](https://github.com/nguyenvukhang/nvim-toggler)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>w` | Toggle Word | **n** |
+
 ## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
 
 Visual select region with labels.
