@@ -53,3 +53,5 @@ require('core.keymaps')
 require('core.autocommands')
 require('core.usercommands')
 ```
+
+## `./lua/plugins/` Folder
