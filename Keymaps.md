@@ -247,7 +247,7 @@ Fix misspelling word and don't leave insert mode.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
-| `<Leader>w` | Toggle Word | **n** |
+| `<Leader>w` | Toggle Word | **n**, **v** |
 
 ## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
 
