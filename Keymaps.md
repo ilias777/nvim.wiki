@@ -46,10 +46,10 @@ Fix misspelling word and don't leave insert mode.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
-| `<C-k>` | Resize split pane up | **n** |
-| `<C-j>` | Resize split pane down | **n** |
-| `<C-K>` | Resize split pane left | **n** |
-| `<C-J>` | Resize split pane right | **n** |
+| `<C-k>` | Move line up | **n** |
+| `<C-j>` | Move line down | **n** |
+| `<C-K>` | Move multiple lines up in visual selection  | **v** |
+| `<C-J>` | Move multiple lines down in visual selection | **v** |
 
 ## Indent lines in visual selection
 
