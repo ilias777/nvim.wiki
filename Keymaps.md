@@ -73,7 +73,7 @@ Fix misspelling word and don't leave insert mode.
 
 # Plugin related Keymaps
 
-## bufferline.nvim
+## [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
