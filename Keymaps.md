@@ -188,6 +188,17 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>fs` | Find Symbols | **n** |
 | `<Leader>fr` | List Registers | **n** |
 
+## [trouble.nvim](https://github.com/folke/trouble.nvim)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>xx` | Trouble Toggle | **n** |
+| `gr` | LSP Reference | **n** |
+| `<Leader>xw` | Trouble Workspace Diagnostics | **n** |
+| `<Leader>xd` | Trouble Document Diagnostics | **n** |
+| `<Leader>xl` | Trouble Location List | **n** |
+| `<Leader>xq` | Trouble Quickfix | **n** |
+
 ## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
 
 Visual select region with labels.
