@@ -57,3 +57,10 @@ Fix misspelling word and don't leave insert mode.
 | --- | --- | --- |
 | `<` | Indent lines to the left | **v** |
 | `>` | Indent lines to the right | **v** |
+
+## Add blank line without leaving normal mode
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<Leader>o` | Open blank line below | **n** |
+| `<Leader>O` | Open blank line above | **n** |
