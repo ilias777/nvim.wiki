@@ -74,3 +74,5 @@ Then you have to install the plugin with Lazy.nvim.
 Here are all the snippets for different filetypes, that [CMP](https://github.com/hrsh7th/nvim-cmp) can load with [LuaSnip](https://github.com/L3MON4D3/LuaSnip).
 
 See this great [YouTube - Video](https://youtu.be/ub0REXjhpmk) how to use LuaSnip.
+
+## `./lua/ftpplugin/` Folder
