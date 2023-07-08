@@ -1,12 +1,10 @@
-# Basic keymaps
-
-## Exit from insert mode
+# Exit from insert mode
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | kj | Fast exit from insert mode | **i** |
 
-## Search
+# Search
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
@@ -15,7 +13,7 @@
 | \<Leader\>R | Search and replace word under the cursor | **n** |
 | \<Leader\>/ | Search and replace in visual selection | **x** |
 
-## Spelling
+# Spelling
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | \<C-l\> | For correcting a word in insert mode | **i** |
