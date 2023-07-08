@@ -34,6 +34,13 @@ In this file is the code to bootstrap lazy.nvim.
 The `mapleader` and the `localmapleader` have to be set before lazy.nvim load all the plugins.
 If you want, you can to change it in this file.
 
+```lua
+vim.g.mapleader = ','
+vim.g.maplocalleader = ','
+
+require('lazy').setup('plugins', opts)
+```
+
 ## `./lua/core` folder
 
 In this folder are the core options and settings for Neovim, like *autocommands*, *usercommands*, *keymaps* and *options*.
