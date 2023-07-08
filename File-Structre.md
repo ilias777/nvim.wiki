@@ -1,3 +1,5 @@
+# File Tree
+
 ```shell
 ~/.config/nvim
 │
