@@ -256,3 +256,14 @@ Visual select region with labels.
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `vm` | Go to the previous buffer | **n** |
+
+## [vim-visual-multi](https://github.com/mg979/vim-visual-multi)
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `<C-n>` | Select words | **n** |
+| `n` | Go to next word | **n** |
+| `N` | Go one word back | **n** |
+| `q` | Quit selection | **n** |
+| `<C-UP` | Create cursors up | **n** |
+| `<C-DOWN` | Create cursors down | **n** |
