@@ -88,7 +88,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-## Treesitter-treehopper
+## nvim-treehopper
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
