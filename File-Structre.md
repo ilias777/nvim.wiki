@@ -41,7 +41,7 @@ vim.g.maplocalleader = ','
 require('lazy').setup('plugins', opts)
 ```
 
-## `./lua/core` folder
+## `./lua/core/` Folder
 
 In this folder are the core options and settings for Neovim, like *autocommands*, *usercommands*, *keymaps* and *options*.
 
