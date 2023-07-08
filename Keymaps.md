@@ -80,12 +80,6 @@ Fix misspelling word and don't leave insert mode.
 | `<S-LEFT>` | Go to the previous buffer | **n** |
 | `<S-RIGHT>` | Go to the next buffer | **n** |
 
-## Treesitter-treehopper
-
-| Keystrokes | Descpription | Mode |
-| --- | --- | --- |
-| `vm` | Go to the previous buffer | **n**, **o**, **x** |
-
 ## lazy.nvim
 
 | Keystrokes | Descpription | Mode |
@@ -93,3 +87,9 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>la` | Open lazy | **n** |
 | `<Leader>ls` | Sync plugins with lazy | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
+
+## Treesitter-treehopper
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `vm` | Go to the previous buffer | **n**, **o**, **x** |
