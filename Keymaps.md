@@ -93,6 +93,18 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>b8` | Go to Buffer 8 | **n** |
 | `<Space>b9` | Go to Buffer 9 | **n** |
 
+## Comment.nvim
+
+| Keystrokes | Descpription | Mode |
+| --- | --- | --- |
+| `gc` | Add line comment in visual selection | **v** |
+| `gb` | Add block comment in visual selection | **v** |
+| `gcc` | Add line comment | **n** |
+| `gbc` | Add block comment | **n** |
+| `gco` | Add comment below | **n** |
+| `gcO` | Add comment above | **n** |
+| `gcA` | Add comment in the end of the line | **n** |
+
 ## lazy.nvim
 
 | Keystrokes | Descpription | Mode |
