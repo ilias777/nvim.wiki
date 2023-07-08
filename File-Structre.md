@@ -23,3 +23,5 @@
 │── init.lua
 └── cheatsheet.txt
 ```
+
+# Understanding the file tree
