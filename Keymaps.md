@@ -1,6 +1,7 @@
 # Basic Keymaps
 
 ## Exit from insert mode
+If you are in insert mode, press `kj` to exit
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
