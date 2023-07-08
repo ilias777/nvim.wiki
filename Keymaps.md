@@ -105,7 +105,7 @@ Fix misspelling word and don't leave insert mode.
 | `gcO` | Add comment above | **n** |
 | `gcA` | Add comment in the end of the line | **n** |
 
-## Git
+## Git ([neogit](https://github.com/NeogitOrg/neogit) - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) - [diffview.nvim](https://github.com/sindrets/diffview.nvim))
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
