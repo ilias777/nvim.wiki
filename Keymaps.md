@@ -21,7 +21,7 @@ Because my german keyboard, `<Leader>s` for **search** is easier to press.
 
 ## Spelling
 
-Fix typo and don't leave insert mode.
+Fix misspelling word and don't leave insert mode.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
