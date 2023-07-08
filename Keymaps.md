@@ -1,13 +1,16 @@
 # Basic Keymaps
 
 ## Exit from insert mode
-If you are in insert mode, press `kj` to exit
+
+If you are in insert mode, press `kj` to exit and go to normal mode.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `kj` | Fast exit from insert mode | **i** |
 
 ## Search
+
+Because my i have a german keyboard, `<Leader>s` for **search** is easier to press.
 
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
@@ -17,16 +20,21 @@ If you are in insert mode, press `kj` to exit
 | `<Leader>/` | Search and replace in visual selection | **x** |
 
 ## Spelling
+
+Fix typo and don't leave insert mode.
+
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `<C-l>` | For correcting a word in insert mode | **i** |
 
 ## Buffers
+
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `<Space>bd` | Delete Buffer | **n** |
 
 ## Resize split panes
+
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `<M-UP>` | Resize split pane up | **n** |
@@ -35,6 +43,7 @@ If you are in insert mode, press `kj` to exit
 | `<M-DOWN>` | Resize split pane right | **n** |
 
 ## Move lines
+
 | Keystrokes | Descpription | Mode |
 | --- | --- | --- |
 | `<C-k>` | Resize split pane up | **n** |
