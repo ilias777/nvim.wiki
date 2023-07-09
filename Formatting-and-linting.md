@@ -127,6 +127,10 @@ require('null-ls').setup({
 
 ## Format on save
 
+Some language servers provides formatting the code and some don't. By pressing the keybinding `<Leader>f`, LSP formatting your code.
+
+Null-ls have the ability to format the code on save. 
+
 ```lua
 require('null-ls').setup({
     on_attach = function(client, bufnr)
