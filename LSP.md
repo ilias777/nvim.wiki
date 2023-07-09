@@ -35,9 +35,9 @@ Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specifi
 
 ```lua
 -- lspconfig.rust_analyzer.setup({
-    -- capabilities = capabilities,
-    -- on_attach = on_attach,
-    -- handlers = handlers,
+--    capabilities = capabilities,
+--    on_attach = on_attach,
+--    handlers = handlers,
 -- })
 ```
 
@@ -91,4 +91,14 @@ lspconfig.tsserver.setup({
         on_attach(client, bufnr)
     end,
 })
+```
+
+## Disable inlay hints
+
+Just uncomment the inlay hints in the `on_attach` function.
+
+```lua
+-- if client.server_capabilities.inlayHintProvider then
+--    vim.lsp.buf.inlay_hint(bufnr, true)
+-- end
 ```
