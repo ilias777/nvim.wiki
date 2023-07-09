@@ -102,3 +102,9 @@ Just comment the inlay hints in the `on_attach` function.
 --    vim.lsp.buf.inlay_hint(bufnr, true)
 -- end
 ```
+
+# Winbar / Statusline with [nvim-navic](https://github.com/SmiteshP/nvim-navic)
+
+
+
+## Enable code context
