@@ -4,7 +4,7 @@
 
 Installing a new language server with [mason](https://github.com/williamboman/mason.nvim).
 
-Just open the command `:Mason` and search for the language server that you want to install. Go with your cursor to this server and install it by pressing `I`.
+Just open the command `:Mason` and search for the language server that you want to install. Go with your cursor to this server and install it by pressing `i`.
 
 **Second step:**
 
@@ -20,3 +20,20 @@ lspconfig.rust_analyzer.setup({
 })
 ```
 For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [server_configuration](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
+
+# Remove a Language Server
+
+**First step:**
+
+Open `:Mason`. Go to your installed server that your want to remove and press `X`.
+
+```lua
+-- lspconfig.rust_analyzer.setup({
+    -- capabilities = capabilities,
+    -- on_attach = on_attach,
+    -- handlers = handlers,
+-- })
+```
+**Second step:**
+
+Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specific language server configuration.
