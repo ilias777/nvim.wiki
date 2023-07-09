@@ -12,7 +12,7 @@ Install the binaries on your system with your favorite package manager, for exam
 
 Then initialize the formatter or linter in the `./lua/plugins/lspconf/null-ls.lua` file.
 
-### Example formatting lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
+### Example formatting Lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
 
 ```shell
 brew install stylua
@@ -43,7 +43,7 @@ require('null-ls').setup({
 })
 ```
 
-### Example formatting python code with [Black](https://black.readthedocs.io/en/stable/)
+### Example formatting Python code with [Black](https://black.readthedocs.io/en/stable/)
 
 ```shell
 brew install black
@@ -93,7 +93,7 @@ require('null-ls').setup({
 })
 ```
 
-### Example lint python code with [Ruff](https://beta.ruff.rs/docs/)
+### Example lint Python code with [Ruff](https://beta.ruff.rs/docs/)
 
 ```shell
 brew install ruff
@@ -106,5 +106,21 @@ Initialize Ruff in null-ls.
 ```lua
 require('null-ls').setup({
     require('null-ls').builtins.diagnostics.ruff,
+})
+```
+
+### Example lint JavaScript code with [ESLint](https://eslint.org/)
+
+```shell
+brew install eslint
+```
+
+Initialize ESLint in null-ls.
+
+`./lua/plugins/lspconf/null-ls.lua`
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.diagnostics.eslint,
 })
 ```
