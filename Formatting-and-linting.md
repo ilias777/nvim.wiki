@@ -2,7 +2,7 @@
 
 **Null-ls** inject LSP diagnostics, code actions and format your code.
 
-More information how to set a new formatter or linter to Neovim, you can see the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) from null-ls.
+For more information how to set a new formatter or linter to Neovim, you can see the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) from null-ls.
 
 ## Formatting lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
 
