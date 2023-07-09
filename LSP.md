@@ -10,7 +10,7 @@ Just open the command `:Mason` and search for the language server that you want 
 
 Go to the `./lua/plugins/lspconf/lsp-config.lua` file.
 
-In the bottom of the file put the settings for the language server.
+In the bottom of the file put the settings to initialize the language server.
 
 ```lua
 lspconfig.rust_analyzer.setup({
