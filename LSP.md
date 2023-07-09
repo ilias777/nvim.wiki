@@ -128,3 +128,17 @@ Enable the plugin in the `./lua/plugins/init.lua`
     },
 }
 ```
+
+**Second**:
+
+Go to the `./lua/plugins/lspconf/lsp-config.lua` and uncomment the linenumbers 37, 38 and 84.
+
+```lua
+-- Winbar with Navic
+vim.o.winbar = "%{%v:lua.require'nvim-navic'.get_location()%}"
+local navic = require('nvim-navic')
+```
+
+```lua
+navic.attach(client, bufnr)
+```
