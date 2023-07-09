@@ -2,10 +2,26 @@
 
 **Null-ls** inject LSP diagnostics, code actions and format your code.
 
-## Formatting Lua with [StyLua](https://github.com/JohnnyMorganz/StyLua)
+## Formatting lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
 
 Install the binaries in your system. Because i'm on a Mac, i installed them with [brew](https://brew.sh/).
 
 ```shell
 brew install stylua
+```
+
+Initialize StyLua in null-ls.
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.formatting.stylua.with({
+        extra_args = {
+        '--indent-type',
+        'Spaces',
+        '--quote-style',
+        'AutoPreferSingle',
+        '--column-width',
+        500,
+    },
+})
 ```
