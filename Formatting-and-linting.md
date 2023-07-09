@@ -4,6 +4,12 @@
 
 For more information how to set a new formatter or linter to Neovim, you can see the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) from null-ls.
 
+## How to set a new formatter or linter
+
+Search for a formatter or linter in the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) on the null-ls repo.
+
+Install the binaries on your system with brew or your favorite package manager, for example with [brew](https://brew.sh/).
+
 ## Formatting lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
 
 Install the binaries in your system. Because i'm on a Mac, i installed them with [brew](https://brew.sh/).
