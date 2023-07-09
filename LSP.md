@@ -166,3 +166,13 @@ Disable the nvim-navic plugin from `./lua/plugins/init.lua` file.
 **Second:**
 
 Comment the linenumbers 37, 38 and 84 in the `./lua/plugins/lspconf/lsp-config.lua` file.
+
+```lua
+-- Winbar with Navic
+-- vim.o.winbar = "%{%v:lua.require'nvim-navic'.get_location()%}"
+-- local navic = require('nvim-navic')
+```
+
+```lua
+-- navic.attach(client, bufnr)
+```
