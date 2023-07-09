@@ -1,6 +1,6 @@
 # Add new keymaps
 
-There are three different ways to set new keybindings.
+There are **three** different ways to set new keybindings.
 
 ## First way **standalone**
 
