@@ -12,6 +12,15 @@ brew install stylua
 
 Initialize StyLua in null-ls.
 
+`./lua/plugins/lspconf/null-ls.lua`
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.formatting.stylua
+})
+```
+Or set some options to the formatter:
+
 ```lua
 require('null-ls').setup({
     require('null-ls').builtins.formatting.stylua.with({
