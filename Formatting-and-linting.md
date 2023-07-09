@@ -92,3 +92,19 @@ require('null-ls').setup({
     },
 })
 ```
+
+### Example lint python code with [Ruff](https://beta.ruff.rs/docs/)
+
+```shell
+brew install ruff
+```
+
+Initialize Ruff in null-ls.
+
+`./lua/plugins/lspconf/null-ls.lua`
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.diagnostics.ruff,
+})
+```
