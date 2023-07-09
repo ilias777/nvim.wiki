@@ -55,6 +55,40 @@ Initialize Black in null-ls.
 
 ```lua
 require('null-ls').setup({
-    require('null-ls').builtins.formatting.black
+    require('null-ls').builtins.formatting.black,
+})
+```
+
+### Example formatting code with [Prettier](https://prettier.io/)
+
+```shell
+brew install prettier
+```
+
+Initialize Prettier in null-ls.
+
+`./lua/plugins/lspconf/null-ls.lua`
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.formatting.prettier,
+})
+```
+
+Or set some options to the formatter:
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.formatting.prettier.with({
+        disabled_filetypes = { 'yaml' },
+        extra_args = {
+            '--single-quote',
+            '--tab-width',
+            4,
+            '--bracket-same-line',
+            '--print-width',
+            100,
+
+    },
 })
 ```
