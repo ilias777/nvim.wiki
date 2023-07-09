@@ -59,12 +59,36 @@ end
 
 Then you have to enable the inlay hints in each configuration of any languager server.
 
-### For Lua
+### Inlay hints for Lua
 
 ```lua
 lspconfig.lua_ls.setup({
     hint = {
         enable = true,
     }
+})
+```
+
+### Inlay hints for JavaScript
+
+```lua
+lspconfig.tsserver.setup({
+    init_options = {
+        preferences = {
+            includeInlayParameterNameHints = 'all',
+            includeInlayParameterNameHintsWhenArgumentMatchesName = true,
+            includeInlayFunctionParameterTypeHints = true,
+            includeInlayVariableTypeHints = true,
+            includeInlayPropertyDeclarationTypeHints = true,
+            includeInlayFunctionLikeReturnTypeHints = true,
+            includeInlayEnumMemberValueHints = true,
+            importModuleSpecifierPreference = 'non-relative',
+        },
+    },
+    on_attach = function(client, bufnr)
+        client.server_capabilities.document_formatting = false
+        client.server_capabilities.document_range_formatting = false
+        on_attach(client, bufnr)
+    end,
 })
 ```
