@@ -54,3 +54,5 @@ if client.server_capabilities.inlayHintProvider then
     vim.lsp.buf.inlay_hint(bufnr, true)
 end
 ```
+
+*Note: this Neovim configuration has already enabled inlay hints*
