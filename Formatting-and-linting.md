@@ -124,3 +124,22 @@ require('null-ls').setup({
     require('null-ls').builtins.diagnostics.eslint,
 })
 ```
+
+## Format on save
+
+```lua
+on_attach = function(client, bufnr)
+    if client.supports_method('textDocument/formatting') then
+        vim.api.nvim_clear_autocmds({ group = augroup, buffer = bufnr })
+        vim.api.nvim_create_autocmd('BufWritePre', {
+            group = augroup,
+            buffer = bufnr,
+            callback = function()
+                lsp_formatting(bufnr)
+            end,
+        })
+    end
+end,
+```
+
+If you don't want to formar on save, please comment the `on_attach` function in the null-ls settings.
