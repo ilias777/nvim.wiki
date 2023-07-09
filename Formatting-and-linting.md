@@ -1,7 +1,5 @@
 # Usage
 
-To format and lint your code is possible with [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim).
+Format and lint your code is possible with [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim).
 
-**Null-ls** helps to format and lint your code.
-
-## Formatting Lua with 
+## Formatting Lua with [StyLua](https://github.com/JohnnyMorganz/StyLua)
