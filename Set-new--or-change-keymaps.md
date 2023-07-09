@@ -27,7 +27,7 @@ wk.register({
 When installing a plugins, set your keybindings in the keys table.
 
 ```lua
-return {
+{
     'LudoPinelli/comment-box.nvim',
     cmd = { 'CBcatalog', 'CBcbox' },
     keys = {
