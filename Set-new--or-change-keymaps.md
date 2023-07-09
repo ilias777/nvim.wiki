@@ -40,3 +40,10 @@ When installing a plugins, set your keybindings in the keys table.
 In this example, the plugin are lazy-load on this key mapping.
 
 # Change existing keymaps
+
+Go to this folders to change any key mapping:
+
+- `./lua/core/keymaps.lua`
+- `./lua/plugnins/which-key.lua`
+
+Or change the key mapping that has been set in the keys table in every plugin configuration by lazy.nvim.
