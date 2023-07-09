@@ -22,4 +22,20 @@ wk.register({
 })
 ```
 
+## Third way with **lazy.nvim**
+
+```lua
+return {
+    's1n7ax/nvim-comment-frame',
+    keys = {
+        { '<leader>cf', desc = 'Single Comment Frame' },
+        { '<leader>cm', desc = 'Multi Comment Frame' },
+    },
+    dependencies = 'nvim-treesitter',
+    config = function()
+        require('nvim-comment-frame').setup()
+    end,
+}
+```
+
 # Change existing keymaps
