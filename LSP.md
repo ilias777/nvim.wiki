@@ -6,7 +6,7 @@
 
 Installing a new language server with [mason](https://github.com/williamboman/mason.nvim).
 
-Just enter the command `:Mason` and search for the language server that you want to install. Go with your cursor to this server and install it by pressing `i`.
+Just enter the command `:Mason` and search for the language server that you want to install. Go with your cursor to the server and install it by pressing `i`.
 
 **Second step:**
 
