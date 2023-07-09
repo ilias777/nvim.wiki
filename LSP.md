@@ -47,7 +47,7 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 ## Enable inlay hints
 
-Inside the `on_attach` function put the following code:
+Inside the `on_attach` function, in the `./lua/plugins/lspconf/lsp-config.lua` file, is this code:
 
 ```lua
 if client.server_capabilities.inlayHintProvider then
