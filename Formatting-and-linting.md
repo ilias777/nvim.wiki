@@ -8,11 +8,11 @@ For more information how to set a new formatter or linter to Neovim, you can see
 
 Search for a formatter or linter in the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) on the null-ls repo.
 
-Install the binaries on your system with brew or your favorite package manager, for example with [brew](https://brew.sh/).
+Install the binaries on your system with your favorite package manager, for example with [brew](https://brew.sh/).
 
-## Formatting lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
+Then initialize the formatter or linter in the `./lua/plugins/lspconf/null-ls.lua` file.
 
-Install the binaries in your system. Because i'm on a Mac, i installed them with [brew](https://brew.sh/).
+### Example formatting lua code with [StyLua](https://github.com/JohnnyMorganz/StyLua)
 
 ```shell
 brew install stylua
