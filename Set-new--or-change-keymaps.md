@@ -24,6 +24,8 @@ wk.register({
 
 ## Third way with **lazy.nvim**
 
+When installing a plugins, set your keybindings in the keys table.
+
 ```lua
 return {
     's1n7ax/nvim-comment-frame',
