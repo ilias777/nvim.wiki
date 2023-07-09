@@ -1,1 +1,3 @@
-# How to use formatting and linting
+# Usage
+
+To format and lint your code is possible with [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim).
