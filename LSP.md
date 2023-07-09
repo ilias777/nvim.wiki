@@ -39,4 +39,4 @@ Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specifi
 -- })
 ```
 
-Make sure the the language server is not listen in the `ensure_installed` table in the `mason-lspconfig` setup function.
+Make sure the the language server is not listen in the `ensure_installed` table in the `mason-lspconfig` setup function in the same file.
