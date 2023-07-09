@@ -28,15 +28,12 @@ When installing a plugins, set your keybindings in the keys table.
 
 ```lua
 return {
-    's1n7ax/nvim-comment-frame',
+    'LudoPinelli/comment-box.nvim',
+    cmd = { 'CBcatalog', 'CBcbox' },
     keys = {
-        { '<leader>cf', desc = 'Single Comment Frame' },
-        { '<leader>cm', desc = 'Multi Comment Frame' },
+        { '<leader>cb', '<cmd>CBcbox<cr>', desc = 'Comment Box' },
+        { '<leader>cc', '<cmd>CBcatalog<cr>', desc = 'Comment Box Catalog' },
     },
-    dependencies = 'nvim-treesitter',
-    config = function()
-        require('nvim-comment-frame').setup()
-    end,
 }
 ```
 
