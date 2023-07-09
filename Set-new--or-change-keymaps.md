@@ -12,4 +12,11 @@ vim.keymap.set('n', '<Space>bd', '<cmd>bd<cr>', { desc = 'Delete Buffer' })
 
 ## Second way with **which-key.nvim**
 
+Go to `./lua/plugins/which-key.lua` and set the new keymaps.
+
+```lua
+['<space>b'] = { name = '+Buffer' },
+['<space>bp'] = { '<cmd>BufferLineTogglePin<cr>', 'Pin Buffer' },
+```
+
 # Change existing keymaps
