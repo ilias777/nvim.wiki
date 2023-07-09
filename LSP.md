@@ -108,3 +108,21 @@ Just comment the inlay hints in the `on_attach` function.
 <img width="1452" alt="navic" src="https://github.com/ilias777/nvim/assets/39212564/1609d422-c04e-43c4-8b90-02d49f30fb17">
 
 ## Enable code context
+
+**First**:
+
+Enable the plugin in the `./lua/plugins/init.lua`
+
+```lua
+{
+    'SmiteshP/nvim-navic',
+    enabled = true,
+    event = 'BufReadPre',
+    dependencies = {
+        'neovim/nvim-lspconfig',
+    },
+    opts = {
+        highlight = true,
+    },
+}
+```
