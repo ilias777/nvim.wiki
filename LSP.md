@@ -111,7 +111,7 @@ Just comment the inlay hints in the `on_attach` function.
 
 ## Enable code context
 
-**First**:
+**First:**
 
 Enable the plugin in the `./lua/plugins/init.lua`
 
@@ -129,7 +129,7 @@ Enable the plugin in the `./lua/plugins/init.lua`
 }
 ```
 
-**Second**:
+**Second:**
 
 Go to the `./lua/plugins/lspconf/lsp-config.lua` file and uncomment the linenumbers 37, 38 and 84.
 
