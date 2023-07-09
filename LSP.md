@@ -95,7 +95,7 @@ lspconfig.tsserver.setup({
 
 ## Disable inlay hints
 
-Just uncomment the inlay hints in the `on_attach` function.
+Just comment the inlay hints in the `on_attach` function.
 
 ```lua
 -- if client.server_capabilities.inlayHintProvider then
