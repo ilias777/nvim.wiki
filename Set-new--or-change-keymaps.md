@@ -2,7 +2,7 @@
 
 There are **three** different ways to set new keybindings.
 
-## 1. **Standalone**
+## 1. Standalone
 
 Go to `./lua/core/keymaps.lua` and put your new kaymap in this file.
 
@@ -10,7 +10,7 @@ Go to `./lua/core/keymaps.lua` and put your new kaymap in this file.
 vim.keymap.set('n', '<Space>bd', '<cmd>bd<cr>', { desc = 'Delete Buffer' })
 ```
 
-## 2. With **which-key.nvim**
+## 2. With which-key.nvim
 
 Go to `./lua/plugins/which-key.lua` and set the new keymaps.
 
@@ -22,7 +22,7 @@ wk.register({
 })
 ```
 
-## 3. With **lazy.nvim**
+## 3. With lazy.nvim
 
 When installing a plugins, set your keybindings in the keys table.
 
