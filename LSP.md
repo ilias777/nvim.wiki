@@ -131,7 +131,7 @@ Enable the plugin in the `./lua/plugins/init.lua`
 
 **Second**:
 
-Go to the `./lua/plugins/lspconf/lsp-config.lua` and uncomment the linenumbers 37, 38 and 84.
+Go to the `./lua/plugins/lspconf/lsp-config.lua` file and uncomment the linenumbers 37, 38 and 84.
 
 ```lua
 -- Winbar with Navic
@@ -142,3 +142,27 @@ local navic = require('nvim-navic')
 ```lua
 navic.attach(client, bufnr)
 ```
+
+## Disable code context
+
+**First:**
+
+Disable the nvim-navic plugin from `./lua/plugins/init.lua` file.
+
+```lua
+{
+    'SmiteshP/nvim-navic',
+    enabled = true,
+    event = 'BufReadPre',
+    dependencies = {
+        'neovim/nvim-lspconfig',
+    },
+    opts = {
+        highlight = true,
+    },
+}
+```
+
+**Second:**
+
+Comment the linenumbers 37, 38 and 84 in the `./lua/plugins/lspconf/lsp-config.lua` file.
