@@ -57,7 +57,7 @@ end
 
 *Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
 
-Then you have to enable the inlay hints in each configuration of any languager server.
+Then you have to enable the inlay hints in each languager server configuration.
 
 ### Inlay hints for Lua
 
