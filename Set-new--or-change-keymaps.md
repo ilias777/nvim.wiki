@@ -38,4 +38,6 @@ return {
 }
 ```
 
+In this example, the plugin are lazy-load on this key mapping.
+
 # Change existing keymaps
