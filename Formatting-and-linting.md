@@ -1,8 +1,8 @@
-# [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim)
+# [Null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim)
 
 **Null-ls** inject LSP diagnostics, code actions and format your code.
 
-For more information how to set a new formatter or linter to Neovim, you can see the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) from null-ls.
+To see all available formatters or linters, see the [builtins](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) on the null-ls repo.
 
 ## How to set a new formatter or linter
 
