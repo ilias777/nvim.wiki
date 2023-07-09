@@ -42,3 +42,19 @@ require('null-ls').setup({
     },
 })
 ```
+
+### Example formatting python code with [Black](https://black.readthedocs.io/en/stable/)
+
+```shell
+brew install black
+```
+
+Initialize Black in null-ls.
+
+`./lua/plugins/lspconf/null-ls.lua`
+
+```lua
+require('null-ls').setup({
+    require('null-ls').builtins.formatting.black
+})
+```
