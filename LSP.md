@@ -27,6 +27,10 @@ For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconf
 
 Open `:Mason`. Go to your installed server that your want to remove and press `X`.
 
+**Second step:**
+
+Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specific language server configuration.
+
 ```lua
 -- lspconfig.rust_analyzer.setup({
     -- capabilities = capabilities,
@@ -34,6 +38,5 @@ Open `:Mason`. Go to your installed server that your want to remove and press `X
     -- handlers = handlers,
 -- })
 ```
-**Second step:**
 
-Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specific language server configuration.
+Make sure the the language server is not listen in the `ensure_installed` table in the `mason-lspconfig` setup function.
