@@ -56,3 +56,5 @@ end
 ```
 
 *Note: this Neovim configuration has already enabled inlay hints*
+
+Then you have to enable the inlay hints in each configuration of any languager server.
