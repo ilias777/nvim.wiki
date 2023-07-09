@@ -55,6 +55,6 @@ if client.server_capabilities.inlayHintProvider then
 end
 ```
 
-*Note: this Neovim configuration has already enabled inlay hints for lua and JavaScript.*
+*Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
 
 Then you have to enable the inlay hints in each configuration of any languager server.
