@@ -107,6 +107,8 @@ Just comment the inlay hints in the `on_attach` function.
 
 <img width="1452" alt="navic" src="https://github.com/ilias777/nvim/assets/39212564/1609d422-c04e-43c4-8b90-02d49f30fb17">
 
+*Note: By default is nvim-navic disabled.*
+
 ## Enable code context
 
 **First**:
