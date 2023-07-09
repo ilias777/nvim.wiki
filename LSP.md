@@ -44,3 +44,13 @@ Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specifi
 Make sure the the language server is not listen in the `ensure_installed` table in the `mason-lspconfig` setup function in the same file.
 
 # Inlay Hints
+
+## Enable inlay hints
+
+Inside the `on_attach` function put the following code:
+
+```lua
+if client.server_capabilities.inlayHintProvider then
+    vim.lsp.buf.inlay_hint(bufnr, true)
+end
+```
