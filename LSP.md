@@ -1,4 +1,6 @@
-# Add new Language Server
+# Language Server
+
+## Add new language server
 
 **First step:**
 
@@ -21,7 +23,7 @@ lspconfig.rust_analyzer.setup({
 ```
 For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [server_configuration](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
 
-# Remove a Language Server
+## Remove a Language Server
 
 **First step:**
 
@@ -40,3 +42,5 @@ Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specifi
 ```
 
 Make sure the the language server is not listen in the `ensure_installed` table in the `mason-lspconfig` setup function in the same file.
+
+# Inlay Hints
