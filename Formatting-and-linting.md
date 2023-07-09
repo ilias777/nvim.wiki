@@ -127,9 +127,9 @@ require('null-ls').setup({
 
 ## Format on save
 
-Some language servers provides formatting the code and some don't. By pressing the keybinding `<Leader>f`, LSP formatting your code.
+Some language servers provides formatting and some others don't. By pressing the keybinding `<Leader>f`, LSP is formatting your code, if this is available.
 
-Null-ls have the ability to format the code on save. 
+Null-ls have the ability to format the code on save.
 
 ```lua
 require('null-ls').setup({
