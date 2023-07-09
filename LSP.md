@@ -152,7 +152,7 @@ Disable the nvim-navic plugin from `./lua/plugins/init.lua` file.
 ```lua
 {
     'SmiteshP/nvim-navic',
-    enabled = true,
+    enabled = false,
     event = 'BufReadPre',
     dependencies = {
         'neovim/nvim-lspconfig',
