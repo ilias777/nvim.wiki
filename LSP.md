@@ -19,4 +19,4 @@ lspconfig.rust_analyzer.setup({
     handlers = handlers,
 })
 ```
-For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and server_configuration(https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
+For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [server_configuration](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
