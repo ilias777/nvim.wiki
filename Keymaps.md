@@ -314,6 +314,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>fo` | Find Old Files   | **n** |
 | `<Leader>fs` | Find Symbols     | **n** |
 | `<Leader>fr` | List Registers   | **n** |
+| `<Leader>ft` | Find Git Files   | **n** |
 
 ## [trouble.nvim](https://github.com/folke/trouble.nvim)
 
