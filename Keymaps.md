@@ -165,14 +165,14 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>gg` | Open Neogit                   | **n**        |
 | `<Leader>go` | Open Diffview                 | **n**        |
 | `<Leader>gc` | Close Diffview                | **n**        |
-| `<leader>gn` | Go to next hunk               | **n**        |
-| `<leader>gp` | Go to previous hunk           | **n**        |
+| `<leader>hn` | Go to next hunk               | **n**        |
+| `<leader>hp` | Go to previous hunk           | **n**        |
 | `<leader>hs` | Stage Hunk                    | **n**, **v** |
 | `<leader>hr` | Reset Hunk                    | **n**, **v** |
 | `<leader>hS` | Stage Buffer                  | **n**        |
 | `<leader>hu` | Undo Stage Buffer             | **n**        |
 | `<leader>hR` | Reset Buffer                  | **n**        |
-| `<leader>hp` | Preview Hunk                  | **n**        |
+| `<leader>hv` | Preview Hunk                  | **n**        |
 | `<leader>hb` | Blame Line                    | **n**        |
 | `<leader>tb` | Git Toggle current blame line | **n**        |
 | `<leader>hd` | Hunk Diffthis                 | **n**        |
@@ -188,7 +188,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>hl` | Hop Line     | **n** |
 | `<Leader>h1` | Hop 1 Char   | **n** |
 | `<Leader>h2` | Hop 2 Chars  | **n** |
-| `<Leader>hv` | Hop Vertical | **n** |
+| `<Leader>hc` | Hop Vertical | **n** |
 
 ## [lazy.nvim](https://github.com/folke/lazy.nvim)
 
