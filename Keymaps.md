@@ -298,23 +298,24 @@ Fix misspelling word and don't leave insert mode.
 
 ## [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 
-| Keystrokes   | Description      | Mode  |
-| ------------ | ---------------- | ----- |
-| `<Leader>ff` | Find Files       | **n** |
-| `<Leader>fe` | File Browser     | **n** |
-| `<Leader>fg` | Find Word        | **n** |
-| `<Leader>fh` | Find Help        | **n** |
-| `<Leader>fb` | Find Buffers     | **n** |
-| `<Leader>fu` | Find Undo        | **n** |
-| `<Leader>fl` | Find Highlight   | **n** |
-| `<Leader>fk` | Find Keymaps     | **n** |
-| `<Leader>fd` | Find Diagnostics | **n** |
-| `<Leader>fc` | Find Commands    | **n** |
-| `<Leader>fj` | Find Emoji       | **n** |
-| `<Leader>fo` | Find Old Files   | **n** |
-| `<Leader>fs` | Find Symbols     | **n** |
-| `<Leader>fr` | List Registers   | **n** |
-| `<Leader>ft` | Find Git Files   | **n** |
+| Keystrokes   | Description        | Mode  |
+| ------------ | ------------------ | ----- |
+| `<Leader>ff` | Find Files         | **n** |
+| `<Leader>fe` | File Browser       | **n** |
+| `<Leader>fg` | Find Word          | **n** |
+| `<Leader>fh` | Find Help          | **n** |
+| `<Leader>fb` | Find Buffers       | **n** |
+| `<Leader>fu` | Find Undo          | **n** |
+| `<Leader>fl` | Find Highlight     | **n** |
+| `<Leader>fk` | Find Keymaps       | **n** |
+| `<Leader>fd` | Find Diagnostics   | **n** |
+| `<Leader>fc` | Find Commands      | **n** |
+| `<Leader>fj` | Find Emoji         | **n** |
+| `<Leader>fo` | Find Old Files     | **n** |
+| `<Leader>fs` | Find Symbols       | **n** |
+| `<Leader>fr` | List Registers     | **n** |
+| `<Leader>ft` | Find Git Files     | **n** |
+| `<Leader>fp` | Find Spell Suggest | **n** |
 
 ## [trouble.nvim](https://github.com/folke/trouble.nvim)
 
