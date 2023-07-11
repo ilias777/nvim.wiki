@@ -2,10 +2,9 @@
 
 **Step 1**
 
-Go to the theme configuration. File `./lua/plugins/theme/catppuccin.lua`.
-Change this settings:
+Go to the theme configuration file `./lua/plugins/theme/catppuccin.lua` and change this settings:
 
-Set `transparent_background = true`
+Set `transparent_background = true`.
 
 ```lua
 catppuccin.setup({
