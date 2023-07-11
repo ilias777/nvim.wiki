@@ -4,8 +4,6 @@
 
 My terminal emulator is [Kitty](https://sw.kovidgoyal.net/kitty/).
 
-**Step 1**
-
 Go to `~/.config/kitty/kitty.conf` and add this lines in this config file.
 
 ```conf
@@ -17,7 +15,7 @@ Restart Kitty.
 
 ## Settings on Neovim
 
-**Step 2**
+**Step 1**
 
 Go to the theme configuration file `./lua/plugins/theme/catppuccin.lua` and change this settings:
 
@@ -29,7 +27,7 @@ catppuccin.setup({
 })
 ```
 
-**Step 3**
+**Step 2**
 
 Comment telescope highlights from line 75 to line 88 in the same file.
 
@@ -57,7 +55,7 @@ catppuccin.setup({
 })
 ```
 
-**Step 4**
+**Step 3**
 
 Go to `./lua/core/options.lua` and set `vim.opt.cursorline = false`.
 
