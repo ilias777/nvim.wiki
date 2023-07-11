@@ -11,3 +11,29 @@ catppuccin.setup({
     transparent_background = true,
 })
 ```
+
+Comment telescope highlights from line 75 to line 88 in the same file.
+
+```lua
+catppuccin.setup({
+    custom_highlights = function(colors)
+        return {
+            -- Telescope
+            -- TelescopeBorder = { fg = colors.blue },
+            -- TelescopeSelectionCaret = { fg = colors.flamingo },
+            -- TelescopeSelection = { fg = colors.text, bg = colors.surface0, style = { 'bold' } },
+            -- TelescopeMatching = { fg = colors.blue },
+            -- TelescopePromptPrefix = { fg = colors.yellow, bg = colors.crust },
+            -- TelescopePromptNormal = { bg = colors.crust },
+            -- TelescopeResultsNormal = { bg = colors.mantle },
+            -- TelescopePreviewNormal = { bg = colors.crust },
+            -- TelescopePromptBorder = { bg = colors.crust, fg = colors.crust },
+            -- TelescopeResultsBorder = { bg = colors.mantle, fg = colors.mantle },
+            -- TelescopePreviewBorder = { bg = colors.crust, fg = colors.crust },
+            -- TelescopePromptTitle = { fg = colors.crust, bg = colors.mauve },
+            -- TelescopeResultsTitle = { fg = colors.crust, bg = colors.mauve },
+            -- TelescopePreviewTitle = { fg = colors.crust, bg = colors.mauve },
+        }
+    end,
+})
+```
