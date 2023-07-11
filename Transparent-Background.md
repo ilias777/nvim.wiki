@@ -1,8 +1,6 @@
 # How to set transparent background
 
-## Settings on Kitty
-
-My terminal emulator is [Kitty](https://sw.kovidgoyal.net/kitty/).
+## Settings on [Kitty](https://sw.kovidgoyal.net/kitty/) terminal
 
 Go to `~/.config/kitty/kitty.conf` and add this lines in this config file.
 
