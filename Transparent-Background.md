@@ -11,10 +11,9 @@ background_opacity 0.7
 background_blur 32
 hide_window_decorations titlebar-only
 ```
-
 Restart Kitty.
 
-**Step 1**
+**Step 2**
 
 Go to the theme configuration file `./lua/plugins/theme/catppuccin.lua` and change this settings:
 
@@ -26,7 +25,7 @@ catppuccin.setup({
 })
 ```
 
-**Step 2**
+**Step 3**
 
 Comment telescope highlights from line 75 to line 88 in the same file.
 
@@ -54,7 +53,7 @@ catppuccin.setup({
 })
 ```
 
-**Step 3**
+**Step 4**
 
 Go to `./lua/core/options.lua` and set `vim.opt.cursorline = false`.
 
