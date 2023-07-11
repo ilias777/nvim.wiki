@@ -2,7 +2,7 @@
 
 My terminal emulator is [Kitty](https://sw.kovidgoyal.net/kitty/).
 
-**Stap 1**
+**Step 1**
 
 Go to `~/.config/kitty/kitty.conf` and add this lines in this config file.
 
