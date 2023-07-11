@@ -62,3 +62,9 @@ Go to `./lua/core/options.lua` and set `vim.opt.cursorline = false`.
 ```lua
 vim.opt.cursorline = false
 ```
+
+# Preview
+
+<img width="1365" alt="tr1" src="https://github.com/ilias777/nvim/assets/39212564/9e4ee624-eb86-44a3-948e-31ab4f3cfe48">
+<img width="1368" alt="tr2" src="https://github.com/ilias777/nvim/assets/39212564/c9488c70-18b3-44d6-ae16-f0396f6e2f9d">
+<img width="1366" alt="tr3" src="https://github.com/ilias777/nvim/assets/39212564/3ebed26a-7061-4290-b130-703120aaac9d">
