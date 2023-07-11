@@ -1,5 +1,7 @@
 # How to set transparent background
 
+## Settings on Kitty
+
 My terminal emulator is [Kitty](https://sw.kovidgoyal.net/kitty/).
 
 **Step 1**
@@ -12,6 +14,8 @@ background_blur 32
 hide_window_decorations titlebar-only
 ```
 Restart Kitty.
+
+## Settings on Neovim
 
 **Step 2**
 
