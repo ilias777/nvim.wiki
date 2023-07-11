@@ -12,6 +12,8 @@ catppuccin.setup({
 })
 ```
 
+**Step 2**
+
 Comment telescope highlights from line 75 to line 88 in the same file.
 
 ```lua
@@ -36,4 +38,12 @@ catppuccin.setup({
         }
     end,
 })
+```
+
+**Step 3**
+
+Go to `./lua/core/options.lua` and set `vim.opt.cursorline = false`.
+
+```lua
+vim.opt.cursorline = false
 ```
