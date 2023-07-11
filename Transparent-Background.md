@@ -1,5 +1,19 @@
 # How to set transparent background
 
+My terminal emulator is [Kitty](https://sw.kovidgoyal.net/kitty/).
+
+**Stap 1**
+
+Go to `~/.config/kitty/kitty.conf` and add this lines in this config file.
+
+```conf
+background_opacity 0.7
+background_blur 32
+hide_window_decorations titlebar-only
+```
+
+Restart Kitty.
+
 **Step 1**
 
 Go to the theme configuration file `./lua/plugins/theme/catppuccin.lua` and change this settings:
