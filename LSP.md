@@ -109,7 +109,7 @@ Just comment the inlay hints in the `on_attach` function.
 
 *Note: By default is nvim-navic disabled.*
 
-## Enable code context
+## Enable code context with navic
 
 **First:**
 
@@ -139,8 +139,18 @@ vim.o.winbar = "%{%v:lua.require'nvim-navic'.get_location()%}"
 local navic = require('nvim-navic')
 ```
 
+**Third:**
+
+Got to each language server configuration and add this lines:
+
 ```lua
-navic.attach(client, bufnr)
+lspconfig.lua_ls.setup({
+    -- other configuration
+    on_attach = function(client, bufnr)
+        navic.attach(client, bufnr)
+    end,
+    -- other configuration
+})
 ```
 
 ## Disable code context
