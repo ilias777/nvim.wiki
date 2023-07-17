@@ -113,7 +113,7 @@ Just comment the inlay hints in the `on_attach` function.
 
 **First:**
 
-Enable the plugin in the `./lua/plugins/init.lua`
+Enable the plugin in the `./lua/plugins/init.lua` file.
 
 ```lua
 {
