@@ -131,7 +131,7 @@ Enable the plugin in the `./lua/plugins/init.lua` file.
 
 **Second:**
 
-Go to the `./lua/plugins/lspconf/lsp-config.lua` file and uncomment the linenumbers 37, 38 and 84.
+Go to the `./lua/plugins/lspconf/lsp-config.lua` file and uncomment the linenumbers 44 and 45.
 
 ```lua
 -- Winbar with Navic
@@ -141,7 +141,7 @@ local navic = require('nvim-navic')
 
 **Third:**
 
-Got to each language server configuration and add this lines:
+Got to each language server configuration and add this lines inside the `setup` function:
 
 ```lua
 lspconfig.lua_ls.setup({
@@ -175,7 +175,7 @@ Disable the nvim-navic plugin from `./lua/plugins/init.lua` file.
 
 **Second:**
 
-Comment the linenumbers 37, 38 and 84 in the `./lua/plugins/lspconf/lsp-config.lua` file.
+Comment the linenumbers 44 and 45 in the `./lua/plugins/lspconf/lsp-config.lua` file.
 
 ```lua
 -- Winbar with Navic
@@ -185,7 +185,7 @@ Comment the linenumbers 37, 38 and 84 in the `./lua/plugins/lspconf/lsp-config.l
 
 **Third:**
 
-Go to each language server and comment the `on_attach` function out.
+Go to each language server and comment the `on_attach` function.
 
 ```lua
 lspconfig.lua_ls.setup({
