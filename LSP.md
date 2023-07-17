@@ -183,6 +183,16 @@ Comment the linenumbers 37, 38 and 84 in the `./lua/plugins/lspconf/lsp-config.l
 -- local navic = require('nvim-navic')
 ```
 
+**Third:**
+
+Go to each language server and comment the `on_attach` function out.
+
 ```lua
--- navic.attach(client, bufnr)
+lspconfig.lua_ls.setup({
+    -- other configuration
+    -- on_attach = function(client, bufnr)
+    --     navic.attach(client, bufnr)
+    -- end,
+    -- other configuration
+})
 ```
