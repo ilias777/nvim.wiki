@@ -47,12 +47,10 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 ## Enable inlay hints
 
-Inside the `on_attach` function, in the `./lua/plugins/lspconf/lsp-config.lua` file, is this code:
+Inside the `./lua/plugins/lspconf/lsp-config.lua` file, is this code:
 
 ```lua
-if client.server_capabilities.inlayHintProvider then
-    vim.lsp.buf.inlay_hint(bufnr, true)
-end
+vim.lsp.buf.inlay_hint(0, true)
 ```
 
 *Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
@@ -95,12 +93,10 @@ lspconfig.tsserver.setup({
 
 ## Disable inlay hints
 
-Just comment the inlay hints in the `on_attach` function.
+Just comment the inlay hints.
 
 ```lua
--- if client.server_capabilities.inlayHintProvider then
---    vim.lsp.buf.inlay_hint(bufnr, true)
--- end
+-- vim.lsp.buf.inlay_hint(bufnr, true)
 ```
 
 # Winbar / Statusline with [nvim-navic](https://github.com/SmiteshP/nvim-navic)
