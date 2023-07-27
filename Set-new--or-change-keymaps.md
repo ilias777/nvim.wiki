@@ -1,6 +1,6 @@
 # Add new keymaps
 
-There are **three** different ways to set new keybindings.
+There are **two** different ways to set new keybindings.
 
 ## 1. Standalone
 
@@ -10,19 +10,7 @@ Go to `./lua/core/keymaps.lua` and put your new kaymap in this file.
 vim.keymap.set('n', '<Space>bd', '<cmd>bd<cr>', { desc = 'Delete Buffer' })
 ```
 
-## 2. With which-key.nvim
-
-Go to `./lua/plugins/which-key.lua` and set the new keymaps.
-
-```lua
-local wk = require('which-key')
-wk.register({
-    ['<space>b'] = { name = '+Buffer' },
-    ['<space>bp'] = { '<cmd>BufferLineTogglePin<cr>', 'Pin Buffer' },
-})
-```
-
-## 3. With lazy.nvim
+## 2. With lazy.nvim
 
 When installing a plugins, set your keybindings in the keys table.
 
@@ -44,6 +32,5 @@ In this example, the plugin are lazy-load on this key mapping.
 Go to this folders to change any key mapping:
 
 - `./lua/core/keymaps.lua`
-- `./lua/plugnins/which-key.lua`
 
 Or change the key mapping that has been set in the keys table in every plugin configuration by lazy.nvim.
