@@ -58,6 +58,13 @@ Fix misspelling word and don't leave insert mode.
 | `<`        | Indent lines to the left  | **v** |
 | `>`        | Indent lines to the right | **v** |
 
+## Jump to Beginn / End of Line in insert mode
+
+| Keystrokes | Description                           | Mode  |
+| ---------- | ------------------------------------- | ----- |
+| `<M-i>`    | Jump to Beginn of Line in insert mode | **i** |
+| `<M-a>`    | Jump to End of Line in insert mode    | **i** |
+
 ## Add blank line without leaving normal mode
 
 | Keystrokes  | Description           | Mode  |
