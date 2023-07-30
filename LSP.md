@@ -17,7 +17,6 @@ In the bottom of the file put the settings to initialize the language server.
 ```lua
 lspconfig.rust_analyzer.setup({
     capabilities = capabilities,
-    on_attach = on_attach,
     handlers = handlers,
 })
 ```
@@ -36,7 +35,6 @@ Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specifi
 ```lua
 -- lspconfig.rust_analyzer.setup({
 --    capabilities = capabilities,
---    on_attach = on_attach,
 --    handlers = handlers,
 -- })
 ```
