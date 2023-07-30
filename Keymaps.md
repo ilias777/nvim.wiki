@@ -186,6 +186,15 @@ Fix misspelling word and don't leave insert mode.
 | `<leader>td` | Git Toggle deleted lines      | **n**        |
 | `vih`        | Visual Select Hunk            | **n**        |
 
+## [glance.nvim](https://github.com/DNLHC/glance.nvim)
+
+| Keystrokes  | Description             | Mode  |
+| ----------- | ----------------------- | ----- |
+| `<Space>gr` | Glance references       | **n** |
+| `<Space>gd` | Glance definitions      | **n** |
+| `<Space>gy` | Glance type_definitions | **n** |
+| `<Space>gm` | Glance implementations  | **n** |
+
 ## [hop.nvim](https://github.com/phaazon/hop.nvim)
 
 | Keystrokes   | Description  | Mode  |
