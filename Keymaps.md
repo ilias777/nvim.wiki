@@ -354,9 +354,9 @@ Fix misspelling word and don't leave insert mode.
 
 Visual select region with labels.
 
-| Keystrokes | Description               | Mode  |
-| ---------- | ------------------------- | ----- |
-| `vm`       | Go to the previous buffer | **n** |
+| Keystrokes | Description          | Mode  |
+| ---------- | -------------------- | ----- |
+| `vm`       | Visual select region | **n** |
 
 ## [vim-visual-multi](https://github.com/mg979/vim-visual-multi)
 
