@@ -200,7 +200,7 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes   | Description  | Mode  |
 | ------------ | ------------ | ----- |
 | `<Leader>a`  | Hop Word     | **n** |
-| `<Leader>ha` | Hop Anywhere | **n** |
+| `<Leader>hh` | Hop Anywhere | **n** |
 | `<Leader>hl` | Hop Line     | **n** |
 | `<Leader>h1` | Hop 1 Char   | **n** |
 | `<Leader>h2` | Hop 2 Chars  | **n** |
