@@ -248,18 +248,18 @@ Fix misspelling word and don't leave insert mode.
 
 ## [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 
-| Keystrokes   | Description                | Mode  |
-| ------------ | -------------------------- | ----- |
-| `<Leader>db` | Add Breakpoint             | **n** |
-| `<Leader>dB` | Add Conditional Breakpoint | **n** |
-| `<Leader>dc` | Dap Continue               | **n** |
-| `<Leader>di` | Dap Step Into              | **n** |
-| `<Leader>dl` | Dap Show Log               | **n** |
-| `<Leader>do` | Dap Step Over              | **n** |
-| `<Leader>dr` | Dap Toggle Repl            | **n** |
-| `<Leader>ds` | Dap Step Out               | **n** |
-| `<Leader>dt` | Dap Terminate              | **n** |
-| `<Leader>du` | DAP UI Toggle              | **n** |
+| Keystrokes    | Description                | Mode  |
+| ------------- | -------------------------- | ----- |
+| `<Leader>db`  | Add Breakpoint             | **n** |
+| `<Leader>dB`  | Add Conditional Breakpoint | **n** |
+| `<Leader>dc`  | Dap Continue               | **n** |
+| `<Leader>dsi` | Dap Step Into              | **n** |
+| `<Leader>dso` | Dap Step Over              | **n** |
+| `<Leader>dst` | Dap Step Out               | **n** |
+| `<Leader>dl`  | Dap Show Log               | **n** |
+| `<Leader>dr`  | Dap Toggle Repl            | **n** |
+| `<Leader>dt`  | Dap Terminate              | **n** |
+| `<Leader>du`  | DAP UI Toggle              | **n** |
 
 ## [nvim-surround](https://github.com/kylechui/nvim-surround)
 
