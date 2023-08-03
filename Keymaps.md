@@ -170,8 +170,8 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes   | Description                   | Mode         |
 | ------------ | ----------------------------- | ------------ |
 | `<Leader>gg` | Open Neogit                   | **n**        |
-| `<Leader>go` | Open Diffview                 | **n**        |
-| `<Leader>gc` | Close Diffview                | **n**        |
+| `<Leader>do` | Open Diffview                 | **n**        |
+| `<Leader>dc` | Close Diffview                | **n**        |
 | `<leader>hn` | Go to next hunk               | **n**        |
 | `<leader>hp` | Go to previous hunk           | **n**        |
 | `<leader>hs` | Stage Hunk                    | **n**, **v** |
