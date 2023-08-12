@@ -33,6 +33,16 @@ Fix misspelling word and don't leave insert mode.
 | ----------- | ------------- | ----- |
 | `<Space>bd` | Delete Buffer | **n** |
 
+## Move to split window using <space> hlkj keys
+
+| Keystrokes | Description              | Mode  |
+| ---------- | ------------------------ | ----- |
+| `<Space>h` | Go left to split window  | **n** |
+| `<Space>l` | Go right to split window | **n** |
+| `<Space>k` | Go up to split window    | **n** |
+| `<Space>j` | Go down to split window  | **n** |
+| `<Space>m` | Max or Equal split       | **n** |
+
 ## Resize split panes
 
 | Keystrokes | Description             | Mode  |
@@ -154,16 +164,6 @@ Fix misspelling word and don't leave insert mode.
 | `r`        | Flash remote                         | **o**               |
 | `<Space>v` | Flash to select node with Treesitter | **n**               |
 | `<C-s>`    | Toggle Flash Search                  | **c**               |
-
-## [focus.nvim](https://github.com/nvim-focus/focus.nvim)
-
-| Keystrokes | Description             | Mode  |
-| ---------- | ----------------------- | ----- |
-| `<Space>h` | Go left pane            | **n** |
-| `<Space>l` | Go right pane           | **n** |
-| `<Space>k` | Go up pane              | **n** |
-| `<Space>j` | Go down pane            | **n** |
-| `<Space>m` | Maximize split and back | **n** |
 
 ## Git ([neogit](https://github.com/NeogitOrg/neogit) - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) - [diffview.nvim](https://github.com/sindrets/diffview.nvim))
 
