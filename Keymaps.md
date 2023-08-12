@@ -220,12 +220,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy  | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-## [multicursors.nvim](https://github.com/smoka7/multicursors.nvim)
-
-| Keystrokes  | Description                         | Mode  |
-| ----------- | ----------------------------------- | ----- |
-| `<Leader>m` | Create Multicursor under the cursor | **n** |
-
 ## LSP - [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
 | Keystrokes       | Description                  | Mode  |
@@ -248,6 +242,12 @@ Fix misspelling word and don't leave insert mode.
 | `gR`             | Go to Reference              | **n** |
 | `<Space>f`       | Formatting                   | **n** |
 | `<Space>1f`      | Range Fromatting             | **n** |
+
+## [multicursors.nvim](https://github.com/smoka7/multicursors.nvim)
+
+| Keystrokes  | Description                         | Mode  |
+| ----------- | ----------------------------------- | ----- |
+| `<Leader>m` | Create Multicursor under the cursor | **n** |
 
 ## [noice.nvim](https://github.com/folke/noice.nvim)
 
