@@ -326,24 +326,25 @@ Fix misspelling word and don't leave insert mode.
 
 ## [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 
-| Keystrokes   | Description        | Mode  |
-| ------------ | ------------------ | ----- |
-| `<Leader>ff` | Find Files         | **n** |
-| `<Leader>fe` | File Browser       | **n** |
-| `<Leader>fg` | Find Word          | **n** |
-| `<Leader>fh` | Find Help          | **n** |
-| `<Leader>fb` | Find Buffers       | **n** |
-| `<Leader>fu` | Find Undo          | **n** |
-| `<Leader>fl` | Find Highlight     | **n** |
-| `<Leader>fk` | Find Keymaps       | **n** |
-| `<Leader>fd` | Find Diagnostics   | **n** |
-| `<Leader>fc` | Find Commands      | **n** |
-| `<Leader>fj` | Find Emoji         | **n** |
-| `<Leader>fo` | Find Old Files     | **n** |
-| `<Leader>fs` | Find Symbols       | **n** |
-| `<Leader>fr` | List Registers     | **n** |
-| `<Leader>ft` | Find Git Files     | **n** |
-| `<Leader>fp` | Find Spell Suggest | **n** |
+| Keystrokes   | Description                  | Mode  |
+| ------------ | ---------------------------- | ----- |
+| `<Leader>fb` | Find Buffers                 | **n** |
+| `<Leader>fc` | Find Command                 | **n** |
+| `<Leader>fd` | Find Diagnostics             | **n** |
+| `<Leader>fe` | File Browser                 | **n** |
+| `<Leader>ff` | Find Files                   | **n** |
+| `<Leader>fg` | Live Grep                    | **n** |
+| `<Leader>fh` | Find Help                    | **n** |
+| `<Leader>fj` | Find Emoji                   | **n** |
+| `<Leader>fk` | Find Keymap                  | **n** |
+| `<Leader>fl` | Find Highlight               | **n** |
+| `<Leader>fo` | Find Old Files               | **n** |
+| `<Leader>fp` | Find Spell Suggest           | **n** |
+| `<Leader>fr` | Grep String Under Cursor     | **n** |
+| `<Leader>fs` | Find Symbols                 | **n** |
+| `<Leader>ft` | Find Git Files               | **n** |
+| `<Leader>fu` | Find Undo                    | **n** |
+| `<Leader>fz` | Change Directory with Zoxide | **n** |
 
 ## [trouble.nvim](https://github.com/folke/trouble.nvim)
 
