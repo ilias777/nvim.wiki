@@ -206,6 +206,12 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>h2` | Hop 2 Chars  | **n** |
 | `<Leader>hc` | Hop Vertical | **n** |
 
+## [inc-rename.nvim](https://github.com/smjonas/inc-rename.nvim)
+
+| Keystrokes   | Description     | Mode  |
+| ------------ | --------------- | ----- |
+| `<Space>ir`  | Rename with LSP | **n** |
+
 ## [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 | Keystrokes   | Description             | Mode  |
