@@ -172,18 +172,20 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>gg` | Open Neogit                   | **n**        |
 | `<Leader>do` | Open Diffview                 | **n**        |
 | `<Leader>dc` | Close Diffview                | **n**        |
-| `<leader>hn` | Go to next hunk               | **n**        |
-| `<leader>hp` | Go to previous hunk           | **n**        |
-| `<leader>hs` | Stage Hunk                    | **n**, **v** |
-| `<leader>hr` | Reset Hunk                    | **n**, **v** |
-| `<leader>hS` | Stage Buffer                  | **n**        |
-| `<leader>hu` | Undo Stage Buffer             | **n**        |
-| `<leader>hR` | Reset Buffer                  | **n**        |
-| `<leader>hv` | Preview Hunk                  | **n**        |
-| `<leader>hb` | Blame Line                    | **n**        |
-| `<leader>tb` | Git Toggle current blame line | **n**        |
-| `<leader>hd` | Hunk Diffthis                 | **n**        |
-| `<leader>td` | Git Toggle deleted lines      | **n**        |
+| `<leader>gn` | Go to next hunk               | **n**        |
+| `<leader>gN` | Go to previous hunk           | **n**        |
+| `<leader>gs` | Stage Hunk                    | **n**, **v** |
+| `<leader>gr` | Reset Hunk                    | **n**, **v** |
+| `<leader>gS` | Stage Buffer                  | **n**        |
+| `<leader>gu` | Undo Stage Buffer             | **n**        |
+| `<leader>gR` | Reset Buffer                  | **n**        |
+| `<leader>gp` | Preview Hunk                  | **n**        |
+| `<leader>gb` | Blame Line                    | **n**        |
+| `<leader>gB` | Blame Line full               | **n**        |
+| `<leader>gt` | Git Toggle current blame line | **n**        |
+| `<leader>gd` | Hunk Diffthis                 | **n**        |
+| `<leader>gD` | Hunk Diffthis                 | **n**        |
+| `<leader>gt` | Git Toggle deleted lines      | **n**        |
 | `vih`        | Visual Select Hunk            | **n**        |
 
 ## [glance.nvim](https://github.com/DNLHC/glance.nvim)
