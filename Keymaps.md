@@ -165,13 +165,25 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>v` | Flash to select node with Treesitter | **n**               |
 | `<C-s>`    | Toggle Flash Search                  | **c**               |
 
-## Git ([neogit](https://github.com/NeogitOrg/neogit) - [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) - [diffview.nvim](https://github.com/sindrets/diffview.nvim))
+## Git
+
+### [neogit](https://github.com/NeogitOrg/neogit)
 
 | Keystrokes   | Description                   | Mode         |
 | ------------ | ----------------------------- | ------------ |
 | `<Leader>gg` | Open Neogit                   | **n**        |
+
+### [diffview.nvim](https://github.com/sindrets/diffview.nvim)
+
+| Keystrokes   | Description                   | Mode         |
+| ------------ | ----------------------------- | ------------ |
 | `<Leader>do` | Open Diffview                 | **n**        |
 | `<Leader>dc` | Close Diffview                | **n**        |
+
+### [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
+
+| Keystrokes   | Description                   | Mode         |
+| ------------ | ----------------------------- | ------------ |
 | `<leader>gn` | Go to next hunk               | **n**        |
 | `<leader>gN` | Go to previous hunk           | **n**        |
 | `<leader>gs` | Stage Hunk                    | **n**, **v** |
