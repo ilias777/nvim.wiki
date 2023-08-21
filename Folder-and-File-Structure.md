@@ -66,7 +66,7 @@ You can put your plugins all in one file (`./lua/plugins/init.lua`) or create a 
 
 **Lazy.nvim loads every file in this directory.**
 
-Then you have to install the plugin with Lazy.nvim.
+Then you have to install the plugin with Lazy.nvim. Just open Lazy with the command `:Lazy` and press `I` to install the plugin.
 
 - See how to install plugins with lazy.nvim &rarr; [here](https://github.com/folke/lazy.nvim#examples)
 - See the commands and usage for Lazy.nvim &rarr; [here](https://github.com/folke/lazy.nvim#-usage)
