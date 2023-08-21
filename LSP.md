@@ -14,13 +14,16 @@ Go to the `./lua/plugins/lspconf/lsp-config.lua` file.
 
 In the bottom of the file put the settings to initialize the language server.
 
+For example, `rust_analyser`:
 ```lua
 lspconfig.rust_analyzer.setup({
     capabilities = capabilities,
     handlers = handlers,
 })
 ```
-For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [server_configuration](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
+For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [mason.nvim](https://github.com/williamboman/mason.nvim)
+
+A full list of all available language server you can see here &rarr; [server_configuration](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
 
 ## Remove a Language Server
 
