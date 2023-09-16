@@ -71,7 +71,8 @@ vim.opt.cursorline = false
 
 # Preview
 
-<img width="1364" alt="tr4" src="https://github.com/ilias777/nvim/assets/39212564/a5fa2c8a-8726-4a71-bdc6-d4c3957f2eed">
-<img width="1365" alt="tr1" src="https://github.com/ilias777/nvim/assets/39212564/9e4ee624-eb86-44a3-948e-31ab4f3cfe48">
-<img width="1368" alt="tr2" src="https://github.com/ilias777/nvim/assets/39212564/c9488c70-18b3-44d6-ae16-f0396f6e2f9d">
-<img width="1366" alt="tr3" src="https://github.com/ilias777/nvim/assets/39212564/3ebed26a-7061-4290-b130-703120aaac9d">
+<img width="1404" alt="tk" src="https://github.com/ilias777/nvim/assets/39212564/2cbe362c-1d32-40cb-aa18-518578b9c15c">
+<img width="1404" alt="t1" src="https://github.com/ilias777/nvim/assets/39212564/c6e95dce-bc7a-4c09-8761-b1bcf9ea34d8">
+<img width="1404" alt="t2" src="https://github.com/ilias777/nvim/assets/39212564/9fe08f89-bd43-4771-bf00-30cafc724a43">
+<img width="1404" alt="t3" src="https://github.com/ilias777/nvim/assets/39212564/937b4fbb-785b-426f-84e1-a746a35c0cf2">
+<img width="1404" alt="t4" src="https://github.com/ilias777/nvim/assets/39212564/d3716044-5fd4-4e44-bc42-f7940b37bb36">
