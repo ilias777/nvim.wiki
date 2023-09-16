@@ -27,7 +27,7 @@ catppuccin.setup({
 
 **Step 2**
 
-Comment telescope highlights from line 75 to line 88 in the same file.
+Comment telescope highlights from line 90 to line 103 in the same file.
 
 ```lua
 catppuccin.setup({
