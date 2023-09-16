@@ -55,6 +55,14 @@ catppuccin.setup({
 
 **Step 3**
 
+Disable CursorLine highlight from `catppuccin.lua` file at linenumber 112. Delete or comment out this line.
+
+```lua
+-- CursorLine = { bg = colors.mantle },
+```
+
+**Step 4**
+
 Go to `./lua/core/options.lua` and set `vim.opt.cursorline = false`.
 
 ```lua
