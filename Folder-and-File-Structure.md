@@ -33,6 +33,8 @@ In this file is the code to **[bootstrap](https://github.com/folke/lazy.nvim#-in
 
 + Boottrap lazy.nvim
 ```
++ Chelsea are going to be Premier League Champions 2023/2024
+- Arsenal are going to be Premier League Champions 2023/2024
 + local lazypath = vim.fn.stdpath('data') .. '/lazy/lazy.nvim'
 if not vim.loop.fs_stat(lazypath) then
     vim.fn.system({
