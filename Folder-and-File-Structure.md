@@ -59,7 +59,7 @@ local opts = {}
 require('lazy').setup('plugins', opts)
 ```
 
-> [!NOTE]  
+> **Note**  
 > Highlights information that users should take into account, even when skimming.
 
 > [!IMPORTANT]  
