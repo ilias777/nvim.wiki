@@ -11,6 +11,15 @@ hide_window_decorations titlebar-only
 ```
 Restart Kitty.
 
+## Settings on [WezTerm](https://wezfurlong.org/wezterm/index.html) terminal
+
+Go to your `~/.wezterm.lua` or `~/.config/wezterm/wezterm.lua` file and add this lines in this config file.
+
+```lua
+config.window_background_opacity = 0.5
+config.macos_window_background_blur = 20
+```
+
 ## Settings on Neovim
 
 **Step 1**
