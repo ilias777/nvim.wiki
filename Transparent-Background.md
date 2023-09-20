@@ -20,6 +20,8 @@ config.window_background_opacity = 0.5
 config.macos_window_background_blur = 20
 ```
 
+Restart WezTerm.
+
 ## Settings on Neovim
 
 **Step 1**
