@@ -59,8 +59,7 @@ local opts = {}
 require('lazy').setup('plugins', opts)
 ```
 
-> :note:
-> This is OK
+> [!NOTE] This is OK
 
 
 ```lua
