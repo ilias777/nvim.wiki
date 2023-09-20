@@ -59,7 +59,7 @@ local opts = {}
 require('lazy').setup('plugins', opts)
 ```
 
-> **Check**
+> :note:
 > This is OK
 
 
