@@ -33,7 +33,7 @@ In this file is the code to **[bootstrap](https://github.com/folke/lazy.nvim#-in
 
 + Boottrap lazy.nvim
 ```
-+local lazypath = vim.fn.stdpath('data') .. '/lazy/lazy.nvim' // highlight-line
++ local lazypath = vim.fn.stdpath('data') .. '/lazy/lazy.nvim'
 if not vim.loop.fs_stat(lazypath) then
     vim.fn.system({
        'git',
