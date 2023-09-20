@@ -58,9 +58,15 @@ local opts = {}
 
 require('lazy').setup('plugins', opts)
 ```
-> [!NOTE]
-> The `mapleader` and the `localmapleader` have to be set **before** lazy.nvim load all the plugins.
-> If you want, you can to change it in this file.
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
 
 ```lua
 vim.g.mapleader = ','
