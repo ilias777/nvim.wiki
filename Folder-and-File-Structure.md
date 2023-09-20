@@ -59,7 +59,7 @@ local opts = {}
 require('lazy').setup('plugins', opts)
 ```
 
-> [!NOTE]
+> Note
 > Hallo
 
 The `mapleader` and the `localmapleader` have to be set **before** lazy.nvim load all the plugins.
