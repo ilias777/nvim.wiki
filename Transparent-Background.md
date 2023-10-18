@@ -28,7 +28,7 @@ Restart WezTerm.
 
 Go to the theme configuration file `./lua/plugins/theme/catppuccin.lua` and change this settings:
 
-Set `transparent_background = true`.
+Make sure that `transparent_background` is set to  `true`.
 
 ```lua
 catppuccin.setup({
