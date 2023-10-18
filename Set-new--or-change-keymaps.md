@@ -12,7 +12,7 @@ vim.keymap.set('n', '<Space>bd', '<cmd>bd<cr>', { desc = 'Delete Buffer' })
 
 ## 2. With lazy.nvim
 
-When installing a plugins, set your keybindings in the keys table.
+When installing a plugins, set your keybindings in the `keys` table.
 
 ```lua
 {
