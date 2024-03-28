@@ -257,12 +257,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>f`       | Formatting                   | **n** |
 | `<Space>1f`      | Range Fromatting             | **n** |
 
-## [multicursors.nvim](https://github.com/smoka7/multicursors.nvim)
-
-| Keystrokes  | Description                         | Mode  |
-| ----------- | ----------------------------------- | ----- |
-| `<Leader>m` | Create Multicursor under the cursor | **n** |
-
 ## [noice.nvim](https://github.com/folke/noice.nvim)
 
 | Keystrokes  | Description     | Mode  |
