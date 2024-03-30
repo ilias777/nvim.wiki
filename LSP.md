@@ -44,7 +44,7 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 # Inlay Hints
 
-## Enable or disable inlay hints
+## Enable inlay hints
 
 Inside the LspAttach autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is this code in the if block:
 
@@ -52,9 +52,11 @@ Inside the LspAttach autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is
 vim.lsp.inlay_hint(ev.buf, true)
 ```
 
-By default inlay hints are enabled.
+*By default inlay hints are enabled.*
 
-To disable it, set the second parameter to `false`, or remove the if block.
+## Disable inlay hints
+
+To disable set the second parameter to `false`, or remove the if block.
 
 *Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
 
