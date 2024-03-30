@@ -66,7 +66,7 @@ catppuccin.setup({
 
 **Step 3**
 
-Disable CursorLine highlight from `catppuccin.lua` file at linenumber 112. Delete or comment out this line.
+Disable CursorLine highlight from `catppuccin.lua` file. Delete or comment out this line.
 
 ```lua
 -- CursorLine = { bg = colors.mantle },
