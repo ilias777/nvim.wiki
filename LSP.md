@@ -17,8 +17,7 @@ In the bottom of the file put the settings to initialize the language server.
 For example, `rust_analyser`:
 ```lua
 lspconfig.rust_analyzer.setup({
-    capabilities = capabilities,
-    handlers = handlers,
+    handlers = handlers, -- Add border
 })
 ```
 For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [mason.nvim](https://github.com/williamboman/mason.nvim)
@@ -37,7 +36,6 @@ Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specifi
 
 ```lua
 -- lspconfig.rust_analyzer.setup({
---    capabilities = capabilities,
 --    handlers = handlers,
 -- })
 ```
@@ -46,13 +44,17 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 # Inlay Hints
 
-## Enable inlay hints
+## Enable or disable inlay hints
 
-Inside the `./lua/plugins/lspconf/lsp-config.lua` file, is this code:
+Inside the LspAttach autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is this code in the if block:
 
 ```lua
 vim.lsp.inlay_hint(ev.buf, true)
 ```
+
+By default inlay hints are enabled.
+
+To disable it, set the second parameter to `false`, or remove the if block.
 
 *Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
 
@@ -90,20 +92,6 @@ lspconfig.tsserver.setup({
         on_attach(client, bufnr)
     end,
 })
-```
-
-## Disable inlay hints
-
-Just comment the inlay hints.
-
-```lua
--- vim.lsp.inlay_hint(ev.buf, true)
-```
-
-or set the second parameter to `false`.
-
-```lua
-vim.lsp.inlay_hint(ev.buf, false)
 ```
 
 # Winbar / Statusline with [nvim-navic](https://github.com/SmiteshP/nvim-navic)
