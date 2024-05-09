@@ -32,7 +32,7 @@ Open `:Mason`. Go to your installed server that your want to remove and press `X
 
 **Second step:**
 
-Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or uncomment the specific language server configuration.
+Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or comment the specific language server configuration.
 
 ```lua
 -- lspconfig.rust_analyzer.setup({
