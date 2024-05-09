@@ -104,3 +104,18 @@ lspconfig.tsserver.setup({
     end,
 })
 ```
+
+### Toggle inlay hints with a keymap
+
+In the same file `./lua/plugins/lspconf/lsp-config.lua` after the `LspAttach` autocommand, are a keymap for toggling the inlay hints:
+
+```lua
+-- ─────────────── TOGGLE INLAY HINTS ────────────
+if vim.lsp.inlay_hint then
+    vim.keymap.set('n', '<Space>ih', function()
+        vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
+    end, { desc = 'Toggle Inlay Hints' })
+end
+```
+
+From here you can change the keymap if you wish.
