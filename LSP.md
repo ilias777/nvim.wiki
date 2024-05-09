@@ -118,4 +118,4 @@ if vim.lsp.inlay_hint then
 end
 ```
 
-From here you can change the keymap if you wish.
+Here you can change the keymap as you like. If your `leader` key are `space`, change it to `<leader>ih`.
