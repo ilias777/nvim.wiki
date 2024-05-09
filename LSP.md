@@ -49,18 +49,27 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 Inside the LspAttach autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is this code in the if block:
 
 ```lua
-vim.lsp.inlay_hint(ev.buf, true)
+-- Inlay Hints
+local client = vim.lsp.get_client_by_id(ev.data.client_id)
+if client.server_capabilities.inlayHintProvider then
+    vim.lsp.inlay_hint.enable(true)
+else
+    vim.lsp.inlay_hint.enable(false)
+end
 ```
 
-*By default inlay hints are enabled.*
+*By default the inlay hints are enabled.*
 
 ## Disable inlay hints
 
-To disable set the second parameter to `false`, or remove the if block.
+To disable the inlay hints, just comment this `if` statement, or remove this block.
 
-*Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
 
 Then you have to enable the inlay hints in each languager server configuration.
+
+## Register the inlay hints for each language
+
+*Note: this Neovim configuration has already enabled inlay hints for Lua and JavaScript.*
 
 ### Inlay hints for Lua
 
