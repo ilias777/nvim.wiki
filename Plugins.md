@@ -8,7 +8,7 @@ Go to `./lua/plugins/` folder and create a `<plugin_name>.lua` file, with the na
 
 **Lazy.nvim loads every file in this directory and installs the plugins.**
 
-*Example:*
+*Example: `./lua/plugins/flash.lua`*
 
 ```lua
 return {
