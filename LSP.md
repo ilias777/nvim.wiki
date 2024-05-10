@@ -46,7 +46,7 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 ## Enable inlay hints
 
-Inside the LspAttach autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is this code in the if block:
+Inside the `LspAttach` autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is this code in the if block:
 
 ```lua
 -- Inlay Hints
