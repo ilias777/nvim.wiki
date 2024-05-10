@@ -18,7 +18,7 @@ return {
 }
 ```
 
-Then you have to open Lazy with the command `:Lazy` and press I to install the plugin, or reopen Neovim and lazy.nvim install the plugin automaticaly.
+Then you have to open Lazy with the command `:Lazy` and press `I` to install the plugin, or reopen Neovim and lazy.nvim install the plugin automaticaly.
 
 **Second way**
 
