@@ -131,4 +131,4 @@ end
 
 Here you can change the keymap as you like.
 
-In this configuration the `Leader` key is the `Space` key. If your `leader` key is `space`, then change it to `<leader>ih`.
+In this configuration the `Leader` key is `,`. If your `Leader` key is `Space`, then change it to `<Leader>ih`.
