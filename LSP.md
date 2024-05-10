@@ -60,7 +60,7 @@ end
 
 *By default the inlay hints are enabled.*
 
-Then you have to enable the inlay hints in each language server configuration.
+Then you have to enable the inlay hints in each language server configuration (see below).
 
 ## Disable inlay hints
 
