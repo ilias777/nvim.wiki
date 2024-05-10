@@ -1,7 +1,7 @@
 # Basic Keymaps
 
 > [!NOTE]
-> `<Leader>` key in this configuration is `<Space>`.
+> `<Leader>` key in this configuration is assigned to `,`.
 
 ## Exit from insert mode
 
