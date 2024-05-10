@@ -60,12 +60,11 @@ end
 
 *By default the inlay hints are enabled.*
 
+Then you have to enable the inlay hints in each language server configuration.
+
 ## Disable inlay hints
 
 To disable the inlay hints, just comment this `if` statement, or remove this block.
-
-
-Then you have to enable the inlay hints in each languager server configuration.
 
 ## Register the inlay hints for each language
 
