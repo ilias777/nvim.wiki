@@ -2,6 +2,9 @@
 
 **Note: `<Leader>` in this configuration is `<Space>` key.**
 
+> [!NOTE]
+> `<Leader>` in this configuration is `<Space>`.
+
 ## Exit from insert mode
 
 If you are in insert mode, press `kj` to exit and go to normal mode.
