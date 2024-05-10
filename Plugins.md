@@ -1,6 +1,4 @@
-# Plugins
-
-## Install a plugin
+# Install a plugin
 
 There are three ways to install a plugin.
 
@@ -74,7 +72,7 @@ return {
 }
 ```
 
-## Uninstall a plugin
+# Uninstall a plugin
 
 There are two ways to uninstall a plugin
 
