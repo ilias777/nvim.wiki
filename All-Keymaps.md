@@ -1,5 +1,7 @@
 # Basic Keymaps
 
+*Note: `<Leader>` in this configuration is `<Space>` key.
+
 ## Exit from insert mode
 
 If you are in insert mode, press `kj` to exit and go to normal mode.
@@ -14,10 +16,8 @@ Because my german keyboard, `<Leader>s` for **search** is easier to press.
 
 | Keystrokes  | Description                              | Mode  |
 | ----------- | ---------------------------------------- | ----- |
-| `<Leader>s` | Search forward like /                    | **n** |
-| `<Leader>S` | Search backwards like ?                  | **n** |
-| `<Leader>R` | Search and replace word under the cursor | **n** |
-| `<Leader>/` | Search and replace in visual selection   | **x** |
+| `<Leader>/` | Search and replace word under the cursor | **n** |
+| `<Leader>R` | Search and replace in visual selection   | **x** |
 
 ## Spelling
 
@@ -27,7 +27,7 @@ Fix misspelling word and don't leave insert mode.
 | ---------- | ------------------------------------ | ----- |
 | `<C-l>`    | For correcting a word in insert mode | **i** |
 
-## Buffers
+## Buffer
 
 | Keystrokes  | Description   | Mode  |
 | ----------- | ------------- | ----- |
@@ -68,14 +68,14 @@ Fix misspelling word and don't leave insert mode.
 | `<`        | Indent lines to the left  | **v** |
 | `>`        | Indent lines to the right | **v** |
 
-## Jump to Beginn / End of Line in insert mode
+## Jump to Beginn / End of Line and go to insert mode
 
 | Keystrokes | Description                           | Mode  |
 | ---------- | ------------------------------------- | ----- |
 | `<M-i>`    | Jump to Beginn of Line in insert mode | **i** |
 | `<M-a>`    | Jump to End of Line in insert mode    | **i** |
 
-## Add blank line without leaving normal mode
+## Add blank line below or above without leaving normal mode
 
 | Keystrokes  | Description           | Mode  |
 | ----------- | --------------------- | ----- |
@@ -88,16 +88,13 @@ Fix misspelling word and don't leave insert mode.
 | ------------ | ------------ | ----- |
 | `<Leader>fn` | Add new file | **n** |
 
+## Fix spelling without leaving the normal mode
+
+| Keystrokes   | Description  | Mode  |
+| ------------ | ------------ | ----- |
+| `z.`         | Fix spelling | **n** |
+
 # Plugin related Keymaps
-
-## [align.nvim](https://github.com/Vonr/align.nvim)
-
-| Keystrokes | Description                                             | Mode  |
-| ---------- | ------------------------------------------------------- | ----- |
-| `aa`       | Aligns to 1 chars, looking left                         | **v** |
-| `as`       | Aligns to 2 chars, looking left and with previews       | **v** |
-| `aw`       | Aligns to a string, looking left and with previews      | **v** |
-| `ar`       | Aligns to a Lua pattern, looking left and with previews | **v** |
 
 ## [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 
@@ -107,6 +104,7 @@ Fix misspelling word and don't leave insert mode.
 | `<S-RIGHT>`       | Go to the next buffer     | **n** |
 | `<Space>bp`       | Pin Buffer                | **n** |
 | `<Space>bk`       | Pick Buffer               | **n** |
+| `<Space>bo`       | Close Other Buffers       | **n** |
 | `<Space>b<LEFT>`  | Move Buffer to the left   | **n** |
 | `<Space>b<RIGHT>` | Move Buffer to the right  | **n** |
 | `<Space>b1`       | Go to Buffer 1            | **n** |
@@ -118,13 +116,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>b7`       | Go to Buffer 7            | **n** |
 | `<Space>b8`       | Go to Buffer 8            | **n** |
 | `<Space>b9`       | Go to Buffer 9            | **n** |
-
-## [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)
-
-| Keystrokes  | Description     | Mode  |
-| ----------- | --------------- | ----- |
-| `<Space>cs` | Cheatsheet      | **v** |
-| `<Space>ce` | Cheatsheet Edit | **v** |
 
 ## [Comment.nvim](https://github.com/numToStr/Comment.nvim)
 
@@ -143,7 +134,7 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes   | Description         | Mode  |
 | ------------ | ------------------- | ----- |
 | `<Leader>cb` | Comment Box         | **n** |
-| `<Leader>cc` | Comment Box Catalog | **n** |
+| `<Leader>cl` | Comment Box Catalog | **n** |
 
 ## [comment-frame](https://github.com/s1n7ax/nvim-comment-frame)
 
@@ -177,8 +168,7 @@ Fix misspelling word and don't leave insert mode.
 
 | Keystrokes   | Description                   | Mode         |
 | ------------ | ----------------------------- | ------------ |
-| `<Leader>do` | Open Diffview                 | **n**        |
-| `<Leader>dc` | Close Diffview                | **n**        |
+| `<Leader>dv` | Toggle Diffview               | **n**        |
 
 ### [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
 
@@ -211,14 +201,14 @@ Fix misspelling word and don't leave insert mode.
 
 ## [hop.nvim](https://github.com/phaazon/hop.nvim)
 
-| Keystrokes   | Description  | Mode  |
-| ------------ | ------------ | ----- |
-| `<Leader>a`  | Hop Word     | **n** |
-| `<Leader>hh` | Hop Anywhere | **n** |
-| `<Leader>hl` | Hop Line     | **n** |
-| `<Leader>h1` | Hop 1 Char   | **n** |
-| `<Leader>h2` | Hop 2 Chars  | **n** |
-| `<Leader>hc` | Hop Vertical | **n** |
+| Keystrokes       | Description  | Mode  |
+| ---------------- | ------------ | ----- |
+| `<Space><Space>` | Hop Word     | **n** |
+| `<Leader>hh`     | Hop Anywhere | **n** |
+| `<Leader>hl`     | Hop Line     | **n** |
+| `<Leader>h1`     | Hop 1 Char   | **n** |
+| `<Leader>h2`     | Hop 2 Chars  | **n** |
+| `<Leader>hc`     | Hop Vertical | **n** |
 
 ## [inc-rename.nvim](https://github.com/smjonas/inc-rename.nvim)
 
@@ -293,39 +283,6 @@ Fix misspelling word and don't leave insert mode.
 | `<C-g>s`           | Add surround in insert mode  | **i** |
 | `yss`              | Add surround in current line | **n** |
 
-## [nvim-tree](https://github.com/nvim-tree/nvim-tree.lua)
-
-| Keystrokes       | Description                                               | Mode  |
-| ---------------- | --------------------------------------------------------- | ----- |
-| `<Space>e`       | Toggle Nvim-Tree                                          | **n** |
-| `<CR> or o`      | cd in the directory                                       | **n** |
-| `<BS>`           | Close current opened directory or parent                  | **n** |
-| `<C-]>`          | cd in the directory under the cursor                      | **n** |
-| `a`              | Add a file                                                | **n** |
-| `a<foldername>/` | Add a directory                                           | **n** |
-| `r`              | Rename                                                    | **n** |
-| `<C-r>`          | Rename a file and omit the filename on input              | **n** |
-| `x`              | Add/remove file/directory to cut clipboard                | **n** |
-| `c`              | Add/remove file/directory to copy clipboard               | **n** |
-| `y`              | Copy name to system clipboard                             | **n** |
-| `Y`              | Copy relative path to system clipboard                    | **n** |
-| `gy`             | Copy absolute path to system clipboard                    | **n** |
-| `p`              | Paste from clipboard                                      | **n** |
-| `d`              | Delete a file                                             | **n** |
-| `D`              | Trash a file (configured in setup())                      | **n** |
-| `]c`             | Go to next git item                                       | **n** |
-| `[c`             | Go to prev git item                                       | **n** |
-| `-`              | Navigate up                                               | **n** |
-| `s`              | Open a file with default system application               | **n** |
-| `s`              | Open a directory with default file manager                | **n** |
-| `<C-v>`          | Open the file in a vertical split                         | **n** |
-| `<C-x>`          | Open the file in a horizontal split                       | **n** |
-| `<C-t>`          | Open the file in a new tab                                | **n** |
-| `<Tab>`          | Open the file as a preview (keeps the cursor in the tree) | **n** |
-| `I`              | Toggle visibility of hidden folders / files               | **n** |
-| `H`              | Toggle visibility of dotfiles                             | **n** |
-| `R`              | Refresh the tree                                          | **n** |
-
 ## [ssr.nvim](https://github.com/cshuaimin/ssr.nvim)
 
 | Keystrokes  | Description                        | Mode         |
@@ -343,15 +300,18 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ff` | Find Files                   | **n** |
 | `<Leader>fg` | Live Grep                    | **n** |
 | `<Leader>fh` | Find Help                    | **n** |
+| `<Leader>fi` | Find Imports                 | **n** |
 | `<Leader>fj` | Find Emoji                   | **n** |
 | `<Leader>fk` | Find Keymap                  | **n** |
 | `<Leader>fl` | Find Highlight               | **n** |
+| `<Leader>fm` | Find Heading                 | **n** |
 | `<Leader>fo` | Find Old Files               | **n** |
 | `<Leader>fp` | Find Spell Suggest           | **n** |
 | `<Leader>fr` | Grep String Under Cursor     | **n** |
 | `<Leader>fs` | Find Symbols                 | **n** |
 | `<Leader>ft` | Find Git Files               | **n** |
 | `<Leader>fu` | Find Undo                    | **n** |
+| `<Leader>fy` | Find Yanks                   | **n** |
 | `<Leader>fz` | Change Directory with Zoxide | **n** |
 
 ## [trouble.nvim](https://github.com/folke/trouble.nvim)
