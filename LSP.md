@@ -14,7 +14,7 @@ Go to the `./lua/plugins/lspconf/lsp-config.lua` file.
 
 In the bottom of the file put the settings to initialize the language server.
 
-For example, `rust_analyser`:
+For example `rust_analyser`:
 ```lua
 lspconfig.rust_analyzer.setup({
     handlers = handlers, -- Add border
