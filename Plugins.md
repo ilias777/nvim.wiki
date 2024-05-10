@@ -8,7 +8,7 @@ Go to `./lua/plugins/` folder and create a `<plugin_name>.lua` file, with the na
 
 **Lazy.nvim loads every file in this directory and installs the plugins.**
 
-*Example: `./lua/plugins/flash.lua`*
+*Example:* `./lua/plugins/flash.lua`
 
 ```lua
 return {
@@ -24,7 +24,7 @@ Then you have to open Lazy with the command `:Lazy` and press `I` to install the
 
 Keep all the plugins in one file. This is the `./lua/plugins/init.lua` file.
 
-Example:
+*Example:* `./lua/plugins/init.lua`
 
 ```lua
 return {
@@ -50,7 +50,7 @@ return {
 
 Keep specific plugins in one file, like `git.lua` in the `./lua/plugins/` folder.
 
-Example:
+*Example:* `./lua/plugins/git.lua`
 
 ```lua
 return {
