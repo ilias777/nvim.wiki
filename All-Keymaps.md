@@ -1,6 +1,6 @@
 # Basic Keymaps
 
-*Note: `<Leader>` in this configuration is `<Space>` key.*
+**Note: `<Leader>` in this configuration is `<Space>` key.**
 
 ## Exit from insert mode
 
