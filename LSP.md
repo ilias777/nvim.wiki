@@ -46,7 +46,7 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 ## Enable inlay hints
 
-Inside the `LspAttach` autocommand `./lua/plugins/lspconf/lsp-config.lua` file, is this code in the if block:
+Inside the `LspAttach` autocommand in the `./lua/plugins/lspconf/lsp-config.lua` file, is this if block:
 
 ```lua
 -- Inlay Hints
@@ -58,13 +58,11 @@ else
 end
 ```
 
+This enables the inlay hints if they are supported from the language server.
+
 *By default the inlay hints are enabled.*
 
-Then you have to enable the inlay hints in each language server configuration (see below).
-
-## Disable inlay hints
-
-To disable the inlay hints, just comment this `if` statement, or remove this block.
+Then you have to enable the inlay hints in each language server configuration.
 
 ## Register the inlay hints for each language
 
@@ -104,7 +102,21 @@ lspconfig.tsserver.setup({
 })
 ```
 
-### Toggle inlay hints with a keymap
+## Disable inlay hints
+
+If you don't like inlay hints, you can disable it be comment this `if` statement, or remove this block.
+
+```lua
+-- Inlay Hints
+-- local client = vim.lsp.get_client_by_id(ev.data.client_id)
+-- if client.server_capabilities.inlayHintProvider then
+--     vim.lsp.inlay_hint.enable(true)
+-- else
+--     vim.lsp.inlay_hint.enable(false)
+-- end
+```
+
+## Toggle inlay hints with a keymap
 
 In the same file `./lua/plugins/lspconf/lsp-config.lua` after the `LspAttach` autocommand, are a keymap for toggling the inlay hints:
 
@@ -117,4 +129,6 @@ if vim.lsp.inlay_hint then
 end
 ```
 
-Here you can change the keymap as you like. If your `leader` key are `space`, change it to `<leader>ih`.
+Here you can change the keymap as you like.
+
+In this configuration the `Leader` key is the `Space` key. If your `leader` key is `space`, then change it to `<leader>ih`.
