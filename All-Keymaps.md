@@ -1,7 +1,5 @@
 # Basic Keymaps
 
-**Note: `<Leader>` in this configuration is `<Space>` key.**
-
 > [!NOTE]
 > `<Leader>` in this configuration is `<Space>`.
 
