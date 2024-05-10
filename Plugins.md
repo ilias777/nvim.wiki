@@ -48,7 +48,7 @@ return {
 
 ## Third way to install a plugin
 
-Keep specific plugins in one file, like `git.lua` in the `,/lua/plugins/` folder.
+Keep specific plugins in one file, like `git.lua` in the `./lua/plugins/` folder.
 
 Example:
 
