@@ -2,13 +2,13 @@
 
 There are three ways to install a plugin.
 
-**First way**
+##First way to install a plugin
 
 Go to `./lua/plugins/` folder and create a `<plugin_name>.lua` file, with the name of the plugin, like `flash.lua`.
 
 **Lazy.nvim loads every file in this directory and installs the plugins.**
 
-Example:
+*Example:*
 
 ```lua
 return {
@@ -20,7 +20,7 @@ return {
 
 Then you have to open Lazy with the command `:Lazy` and press `I` to install the plugin, or reopen Neovim and lazy.nvim install the plugin automaticaly.
 
-**Second way**
+##Second way to install a plugin
 
 Keep all the plugins in one file. This is the `./lua/plugins/init.lua` file.
 
@@ -46,7 +46,7 @@ return {
 }
 ```
 
-**Third way**
+##Third way to install a plugin
 
 Keep specific plugins in one file, like `git.lua` in the `,/lua/plugins/` folder.
 
@@ -76,11 +76,11 @@ return {
 
 There are two ways to uninstall a plugin
 
-**First way**
+##First way to uninstall a plugin
 
 Delete the the plugin file from the `./lua/plugins/` folder. Open lazy.nvim with the command `:Lazy` and press `X`.
 
-**Second way**
+##Second way to uninstall a plugin
 
 Add `enabled = false` in the plugin option.
 
