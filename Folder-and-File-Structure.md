@@ -20,8 +20,7 @@
 │   └── lua.lua
 ├── ftplugin
 │   └── java.lua
-│── init.lua
-└── cheatsheet.txt
+└── init.lua
 ```
 
 # Understanding the file tree
@@ -108,9 +107,3 @@ See this great [YouTube - Video](https://youtu.be/ub0REXjhpmk) how to use LuaSni
 ## `./lua/ftplugin/` Folder
 
 In this folder is the configuration file, to work with `*.java` files in Neovim.
-
-## `./cheatsheet.txt` File
-
-This file is for the [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim) plugin.
-
-With this plugin, you can manage your own commands and see them using Telescope.
