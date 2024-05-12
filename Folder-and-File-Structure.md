@@ -3,24 +3,24 @@
 ```shell
 ~/.config/nvim
 │
-├── lua
+├── lua                         # LUA FOLDER
 │   ├── core
-│   │   ├── autocommands.lua
-│   │   ├── usercommands.lua
-│   │   ├── keymaps.lua
-│   │   └── options.lua
+│   │   ├── autocommands.lua    # File to store all the autocommands
+│   │   ├── usercommands.lua    # File to store all the usercommands
+│   │   ├── keymaps.lua         # Keybindings
+│   │   └── options.lua         # All Neovim options
 │   └── plugins
-│       ├── init.lua
-│       ├── plugin_1.lua
-│       ├── plugin_2.lua
+│       ├── init.lua            # Many plugins in one file
+│       ├── plugin_1.lua        # One or more plugins in one file
+│       ├── plugin_2.lua        # One or more plugins in one file
 │       ├── **
 │       └── plugin_xx.lua
 ├── snippets
-│   ├── javaspript.lua
-│   └── lua.lua
+│   ├── javaspript.lua          # JavaScript snippets
+│   └── lua.lua                 # Lua snippets
 ├── ftplugin
-│   └── java.lua
-└── init.lua
+│   └── java.lua                # Java configuration
+└── init.lua                    # Main file
 ```
 
 # Understanding the file tree
