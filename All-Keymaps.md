@@ -134,7 +134,9 @@ Fix misspelling word and don't leave insert mode.
 
 | Keystrokes   | Description         | Mode  |
 | ------------ | ------------------- | ----- |
-| `<Leader>cb` | Comment Box         | **n** |
+| `<Leader>cb` | Comment Box Big     | **n** |
+| `<Leader>cd` | Comment Box Delete  | **n** |
+| `<Leader>ca` | Comment Box Auto    | **n** |
 | `<Leader>cl` | Comment Box Catalog | **n** |
 
 ## [comment-frame](https://github.com/s1n7ax/nvim-comment-frame)
