@@ -1,9 +1,11 @@
-# Basic Keymaps
+# All Keymaps
 
 > [!NOTE]
 > `<Leader>` key in this configuration is assigned to `,`
 
-## Exit from insert mode
+## Basic Keymaps
+
+### Exit from insert mode
 
 If you are in insert mode, press `kj` to exit and go to normal mode.
 
@@ -11,7 +13,7 @@ If you are in insert mode, press `kj` to exit and go to normal mode.
 | ---------- | -------------------------- | ----- |
 | `kj`       | Fast exit from insert mode | **i** |
 
-## Search
+### Search
 
 Because my german keyboard, `<Leader>s` for **search** is easier to press.
 
@@ -20,7 +22,7 @@ Because my german keyboard, `<Leader>s` for **search** is easier to press.
 | `<Leader>/` | Search and replace word under the cursor | **n** |
 | `<Leader>R` | Search and replace in visual selection   | **x** |
 
-## Spelling
+### Spelling
 
 Fix misspelling word and don't leave insert mode.
 
@@ -28,13 +30,13 @@ Fix misspelling word and don't leave insert mode.
 | ---------- | ------------------------------------ | ----- |
 | `<C-l>`    | For correcting a word in insert mode | **i** |
 
-## Buffer
+### Buffer
 
 | Keystrokes  | Description   | Mode  |
 | ----------- | ------------- | ----- |
 | `<Space>bd` | Delete Buffer | **n** |
 
-## Move to split window using <space> hlkj keys
+### Move to split window using <space> hlkj keys
 
 | Keystrokes | Description              | Mode  |
 | ---------- | ------------------------ | ----- |
@@ -44,7 +46,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>j` | Go down to split window  | **n** |
 | `<Space>m` | Max or Equal split       | **n** |
 
-## Resize split panes
+### Resize split panes
 
 | Keystrokes | Description             | Mode  |
 | ---------- | ----------------------- | ----- |
@@ -53,7 +55,7 @@ Fix misspelling word and don't leave insert mode.
 | `<M-LEFT>` | Resize split pane left  | **n** |
 | `<M-DOWN>` | Resize split pane right | **n** |
 
-## Move lines
+### Move lines
 
 | Keystrokes | Description                                  | Mode  |
 | ---------- | -------------------------------------------- | ----- |
@@ -62,40 +64,40 @@ Fix misspelling word and don't leave insert mode.
 | `<C-k>`    | Move multiple lines up in visual selection   | **v** |
 | `<C-j>`    | Move multiple lines down in visual selection | **v** |
 
-## Indent lines in visual selection
+### Indent lines in visual selection
 
 | Keystrokes | Description               | Mode  |
 | ---------- | ------------------------- | ----- |
 | `<`        | Indent lines to the left  | **v** |
 | `>`        | Indent lines to the right | **v** |
 
-## Jump to Beginn / End of Line and go to insert mode
+### Jump to Beginn / End of Line and go to insert mode
 
 | Keystrokes | Description                           | Mode  |
 | ---------- | ------------------------------------- | ----- |
 | `<M-i>`    | Jump to Beginn of Line in insert mode | **i** |
 | `<M-a>`    | Jump to End of Line in insert mode    | **i** |
 
-## Add blank line below or above without leaving normal mode
+### Add blank line below or above without leaving normal mode
 
-| Keystrokes  | Description           | Mode  |
-| ----------- | --------------------- | ----- |
-| `<Leader>o` | Open blank line below | **n** |
-| `<Leader>O` | Open blank line above | **n** |
+| Keystrokes       | Description           | Mode  |
+| ---------------- | --------------------- | ----- |
+| `<Space><Up>`    | Open blank line below | **n** |
+| `<Leader><Down>` | Open blank line above | **n** |
 
-## Add a new file
+### Add a new file
 
 | Keystrokes   | Description  | Mode  |
 | ------------ | ------------ | ----- |
 | `<Leader>fn` | Add new file | **n** |
 
-## Fix spelling without leaving the normal mode
+### Fix spelling without leaving the normal mode
 
 | Keystrokes   | Description  | Mode  |
 | ------------ | ------------ | ----- |
 | `z.`         | Fix spelling | **n** |
 
-# Plugin related Keymaps
+## Plugin related Keymaps
 
 ## [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 
