@@ -1,24 +1,22 @@
-# Keymaps
+# Basic Keymaps
 
 > [!NOTE]
 > `<Leader>` key in this configuration is assigned to `,`
 
-## Basic Keymaps
-
-### Exit from insert mode
+## Exit from insert mode
 
 | Keystrokes | Description                | Mode  |
 | ---------- | -------------------------- | ----- |
 | `kj`       | Fast exit from insert mode | **i** |
 
-### Search
+## Search
 
 | Keystrokes  | Description                              | Mode  |
 | ----------- | ---------------------------------------- | ----- |
 | `<Leader>/` | Search and replace word under the cursor | **n** |
 | `<Leader>R` | Search and replace in visual selection   | **x** |
 
-### Spelling
+## Spelling
 
 Fix misspelling word and don't leave insert mode.
 
@@ -26,13 +24,13 @@ Fix misspelling word and don't leave insert mode.
 | ---------- | ------------------------------------ | ----- |
 | `<C-l>`    | For correcting a word in insert mode | **i** |
 
-### Buffer
+## Buffer
 
 | Keystrokes  | Description   | Mode  |
 | ----------- | ------------- | ----- |
 | `<Space>bd` | Delete Buffer | **n** |
 
-### Move to split window using <space> hlkj keys
+## Move to split window using <space> hlkj keys
 
 | Keystrokes | Description              | Mode  |
 | ---------- | ------------------------ | ----- |
@@ -42,7 +40,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>j` | Go down to split window  | **n** |
 | `<Space>m` | Max or Equal split       | **n** |
 
-### Resize split panes
+## Resize split panes
 
 | Keystrokes | Description             | Mode  |
 | ---------- | ----------------------- | ----- |
@@ -51,7 +49,7 @@ Fix misspelling word and don't leave insert mode.
 | `<M-LEFT>` | Resize split pane left  | **n** |
 | `<M-DOWN>` | Resize split pane right | **n** |
 
-### Move lines
+## Move lines
 
 | Keystrokes | Description                                  | Mode  |
 | ---------- | -------------------------------------------- | ----- |
@@ -60,7 +58,7 @@ Fix misspelling word and don't leave insert mode.
 | `<C-k>`    | Move multiple lines up in visual selection   | **v** |
 | `<C-j>`    | Move multiple lines down in visual selection | **v** |
 
-### Indent lines in visual selection
+## Indent lines in visual selection
 
 | Keystrokes | Description               | Mode  |
 | ---------- | ------------------------- | ----- |
@@ -74,14 +72,14 @@ Fix misspelling word and don't leave insert mode.
 | `<M-i>`    | Jump to Beginn of Line in insert mode | **i** |
 | `<M-a>`    | Jump to End of Line in insert mode    | **i** |
 
-### Add blank line below or above without leaving normal mode
+## Add blank line below or above without leaving normal mode
 
 | Keystrokes       | Description           | Mode  |
 | ---------------- | --------------------- | ----- |
 | `<Space><Up>`    | Open blank line below | **n** |
 | `<Leader><Down>` | Open blank line above | **n** |
 
-### Add a new file
+## Add a new file
 
 | Keystrokes   | Description  | Mode  |
 | ------------ | ------------ | ----- |
@@ -93,7 +91,50 @@ Fix misspelling word and don't leave insert mode.
 | ------------ | ------------ | ----- |
 | `z.`         | Fix spelling | **n** |
 
-## Plugin related Keymaps
+# LSP related Keymaps
+
+## [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
+
+| Keystrokes       | Description                  | Mode  |
+| ---------------- | ---------------------------- | ----- |
+| `gD`             | Go to Declaration            | **n** |
+| `gd`             | Go to Definition             | **n** |
+| `K`              | Hover                        | **n** |
+| `gI`             | Go to Implementation         | **n** |
+| `<Leader>k`      | Signature Help               | **n** |
+| `<Space>wa`      | Add workspace folder         | **n** |
+| `<Space>wr`      | Remove workspace folder      | **n** |
+| `<Space>wl`      | List workspace folders       | **n** |
+| `<Space>D`       | Type Definition              | **n** |
+| `<Space>rn`      | Rename with LSP              | **n** |
+| `<Space>ca`      | Code Action LSP              | **n** |
+| `gR`             | Go to Reference              | **n** |
+| `<Space>f`       | Formatting                   | **n** |
+| `<Space>d`       | Open Diagnostic Window       | **n** |
+| `<Space><LEFT>`  | Previous Diagnostic          | **n** |
+| `<Space><RIGHT>` | Next Diagnostic              | **n** |
+| `<Space>q`       | Send Diagnostic to Locallist | **n** |
+
+## [glance.nvim](https://github.com/DNLHC/glance.nvim)
+
+| Keystrokes  | Description             | Mode  |
+| ----------- | ----------------------- | ----- |
+| `<Space>gr` | Glance references       | **n** |
+| `<Space>gd` | Glance definitions      | **n** |
+| `<Space>gy` | Glance type_definitions | **n** |
+| `<Space>gm` | Glance implementations  | **n** |
+
+## [inc-rename.nvim](https://github.com/smjonas/inc-rename.nvim)
+
+| Keystrokes   | Description     | Mode  |
+| ------------ | --------------- | ----- |
+| `<Space>ir`  | Rename with LSP | **n** |
+
+## [outline.nvim](https://github.com/hedyhli/outline.nvim)
+
+| Keystrokes  | Description    | Mode  |
+| ----------- | -------------- | ----- |
+| `<Space>o`  | Toggle Outline | **n** |
 
 ## [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 
@@ -191,15 +232,6 @@ Fix misspelling word and don't leave insert mode.
 | `<leader>gt` | Git Toggle deleted lines      | **n**        |
 | `vih`        | Visual Select Hunk            | **n**        |
 
-## [glance.nvim](https://github.com/DNLHC/glance.nvim)
-
-| Keystrokes  | Description             | Mode  |
-| ----------- | ----------------------- | ----- |
-| `<Space>gr` | Glance references       | **n** |
-| `<Space>gd` | Glance definitions      | **n** |
-| `<Space>gy` | Glance type_definitions | **n** |
-| `<Space>gm` | Glance implementations  | **n** |
-
 ## [hop.nvim](https://github.com/phaazon/hop.nvim)
 
 | Keystrokes       | Description  | Mode  |
@@ -211,12 +243,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>h2`     | Hop 2 Chars  | **n** |
 | `<Leader>hc`     | Hop Vertical | **n** |
 
-## [inc-rename.nvim](https://github.com/smjonas/inc-rename.nvim)
-
-| Keystrokes   | Description     | Mode  |
-| ------------ | --------------- | ----- |
-| `<Space>ir`  | Rename with LSP | **n** |
-
 ## [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 | Keystrokes   | Description             | Mode  |
@@ -225,28 +251,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy  | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-## LSP - [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
-| Keystrokes       | Description                  | Mode  |
-| ---------------- | ---------------------------- | ----- |
-| `<Space>d`       | Open Diagnostic Window       | **n** |
-| `<Space><LEFT>`  | Previous Diagnostic          | **n** |
-| `<Space><RIGHT>` | Next Diagnostic              | **n** |
-| `<Space>q`       | Send Diagnostic to Locallist | **n** |
-| `gD`             | Go to Declaration            | **n** |
-| `gd`             | Go to Definition             | **n** |
-| `K`              | Hover                        | **n** |
-| `gI`             | Go to Implementation         | **n** |
-| `<Leader>k`      | Signature Help               | **n** |
-| `<Space>wa`      | Add workspace folder         | **n** |
-| `<Space>wr`      | Remove workspace folder      | **n** |
-| `<Space>wl`      | List workspace folders       | **n** |
-| `<Space>d`       | Type Definition              | **n** |
-| `<Space>rn`      | Rename with LSP              | **n** |
-| `<Space>ca`      | Code Action LSP              | **n** |
-| `gR`             | Go to Reference              | **n** |
-| `<Space>f`       | Formatting                   | **n** |
-| `<Space>1f`      | Range Fromatting             | **n** |
 
 ## [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 
