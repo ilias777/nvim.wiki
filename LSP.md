@@ -17,7 +17,7 @@ In the bottom of the file put the settings to initialize the language server.
 For example `rust_analyser`:
 ```lua
 lspconfig.rust_analyzer.setup({
-    handlers = handlers, -- Add border
+    handlers = handlers, -- Add border on lsp hover and lsp signature help
 })
 ```
 For more information see [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) and [mason.nvim](https://github.com/williamboman/mason.nvim)
