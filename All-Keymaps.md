@@ -1,4 +1,4 @@
-# All Keymaps
+# Keymaps
 
 > [!NOTE]
 > `<Leader>` key in this configuration is assigned to `,`
