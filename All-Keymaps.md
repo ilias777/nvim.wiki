@@ -250,6 +250,14 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>f`       | Formatting                   | **n** |
 | `<Space>1f`      | Range Fromatting             | **n** |
 
+## [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
+
+| Keystrokes   | Description              | Mode  |
+| ------------ | ------------------------ | ----- |
+| `<Space>e`   | Neotree Filesystem       | **n** |
+| `<Leader>e`  | Neotree Float Filesystem | **n** |
+| `<Leader>b`  | Neotree Float Buffers    | **n** |
+
 ## [noice.nvim](https://github.com/folke/noice.nvim)
 
 | Keystrokes  | Description     | Mode  |
