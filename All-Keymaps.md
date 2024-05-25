@@ -136,6 +136,40 @@ Fix misspelling word and don't leave insert mode.
 | ----------- | -------------- | ----- |
 | `<Space>o`  | Toggle Outline | **n** |
 
+# Git
+
+## [neogit](https://github.com/NeogitOrg/neogit)
+
+| Keystrokes   | Description                   | Mode         |
+| ------------ | ----------------------------- | ------------ |
+| `<Leader>gg` | Open Neogit                   | **n**        |
+
+## [diffview.nvim](https://github.com/sindrets/diffview.nvim)
+
+| Keystrokes   | Description                   | Mode         |
+| ------------ | ----------------------------- | ------------ |
+| `<Leader>dv` | Toggle Diffview               | **n**        |
+
+## [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
+
+| Keystrokes   | Description                   | Mode         |
+| ------------ | ----------------------------- | ------------ |
+| `<leader>gn` | Go to next hunk               | **n**        |
+| `<leader>gN` | Go to previous hunk           | **n**        |
+| `<leader>gs` | Stage Hunk                    | **n**, **v** |
+| `<leader>gr` | Reset Hunk                    | **n**, **v** |
+| `<leader>gS` | Stage Buffer                  | **n**        |
+| `<leader>gu` | Undo Stage Buffer             | **n**        |
+| `<leader>gR` | Reset Buffer                  | **n**        |
+| `<leader>gp` | Preview Hunk                  | **n**        |
+| `<leader>gb` | Blame Line                    | **n**        |
+| `<leader>gB` | Blame Line full               | **n**        |
+| `<leader>gt` | Git Toggle current blame line | **n**        |
+| `<leader>gd` | Hunk Diffthis                 | **n**        |
+| `<leader>gD` | Hunk Diffthis                 | **n**        |
+| `<leader>gt` | Git Toggle deleted lines      | **n**        |
+| `vih`        | Visual Select Hunk            | **n**        |
+
 ## [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 
 | Keystrokes        | Description               | Mode  |
@@ -198,39 +232,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>v` | Flash to select node with Treesitter | **n**               |
 | `<C-s>`    | Toggle Flash Search                  | **c**               |
 
-## Git
-
-### [neogit](https://github.com/NeogitOrg/neogit)
-
-| Keystrokes   | Description                   | Mode         |
-| ------------ | ----------------------------- | ------------ |
-| `<Leader>gg` | Open Neogit                   | **n**        |
-
-### [diffview.nvim](https://github.com/sindrets/diffview.nvim)
-
-| Keystrokes   | Description                   | Mode         |
-| ------------ | ----------------------------- | ------------ |
-| `<Leader>dv` | Toggle Diffview               | **n**        |
-
-### [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
-
-| Keystrokes   | Description                   | Mode         |
-| ------------ | ----------------------------- | ------------ |
-| `<leader>gn` | Go to next hunk               | **n**        |
-| `<leader>gN` | Go to previous hunk           | **n**        |
-| `<leader>gs` | Stage Hunk                    | **n**, **v** |
-| `<leader>gr` | Reset Hunk                    | **n**, **v** |
-| `<leader>gS` | Stage Buffer                  | **n**        |
-| `<leader>gu` | Undo Stage Buffer             | **n**        |
-| `<leader>gR` | Reset Buffer                  | **n**        |
-| `<leader>gp` | Preview Hunk                  | **n**        |
-| `<leader>gb` | Blame Line                    | **n**        |
-| `<leader>gB` | Blame Line full               | **n**        |
-| `<leader>gt` | Git Toggle current blame line | **n**        |
-| `<leader>gd` | Hunk Diffthis                 | **n**        |
-| `<leader>gD` | Hunk Diffthis                 | **n**        |
-| `<leader>gt` | Git Toggle deleted lines      | **n**        |
-| `vih`        | Visual Select Hunk            | **n**        |
 
 ## [hop.nvim](https://github.com/phaazon/hop.nvim)
 
