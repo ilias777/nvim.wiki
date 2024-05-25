@@ -9,13 +9,6 @@
 | ---------- | -------------------------- | ----- |
 | `kj`       | Fast exit from insert mode | **i** |
 
-## Search
-
-| Keystrokes  | Description                              | Mode  |
-| ----------- | ---------------------------------------- | ----- |
-| `<Leader>/` | Search and replace word under the cursor | **n** |
-| `<Leader>R` | Search and replace in visual selection   | **x** |
-
 ## Spelling
 
 Fix misspelling word and don't leave insert mode.
@@ -326,6 +319,13 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>du`  | DAP UI Toggle              | **n** |
 
 # Search and replace
+
+## Search and replace word under the cursor
+
+| Keystrokes  | Description                              | Mode  |
+| ----------- | ---------------------------------------- | ----- |
+| `<Leader>/` | Search and replace word under the cursor | **n** |
+| `<Leader>R` | Search and replace in visual selection   | **x** |
 
 ## [ssr.nvim](https://github.com/cshuaimin/ssr.nvim)
 
