@@ -15,8 +15,6 @@ If you are in insert mode, press `kj` to exit and go to normal mode.
 
 ### Search
 
-Because my german keyboard, `<Leader>s` for **search** is easier to press.
-
 | Keystrokes  | Description                              | Mode  |
 | ----------- | ---------------------------------------- | ----- |
 | `<Leader>/` | Search and replace word under the cursor | **n** |
