@@ -65,7 +65,7 @@ Fix misspelling word and don't leave insert mode.
 | `<`        | Indent lines to the left  | **v** |
 | `>`        | Indent lines to the right | **v** |
 
-### Jump to Beginn / End of Line and go to insert mode
+## Jump to Beginn / End of Line and go to insert mode
 
 | Keystrokes | Description                           | Mode  |
 | ---------- | ------------------------------------- | ----- |
@@ -85,13 +85,13 @@ Fix misspelling word and don't leave insert mode.
 | ------------ | ------------ | ----- |
 | `<Leader>fn` | Add new file | **n** |
 
-### Fix spelling without leaving the normal mode
+## Fix spelling without leaving the normal mode
 
 | Keystrokes   | Description  | Mode  |
 | ------------ | ------------ | ----- |
 | `z.`         | Fix spelling | **n** |
 
-# LSP related Keymaps
+# LSP Keymaps
 
 ## [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
@@ -136,6 +136,17 @@ Fix misspelling word and don't leave insert mode.
 | ----------- | -------------- | ----- |
 | `<Space>o`  | Toggle Outline | **n** |
 
+## [trouble.nvim](https://github.com/folke/trouble.nvim)
+
+| Keystrokes   | Description                   | Mode  |
+| ------------ | ----------------------------- | ----- |
+| `<Leader>xx` | Trouble Toggle                | **n** |
+| `gr`         | LSP Reference                 | **n** |
+| `<Leader>xw` | Trouble Workspace Diagnostics | **n** |
+| `<Leader>xd` | Trouble Document Diagnostics  | **n** |
+| `<Leader>xl` | Trouble Location List         | **n** |
+| `<Leader>xq` | Trouble Quickfix              | **n** |
+
 # Git
 
 ## [neogit](https://github.com/NeogitOrg/neogit)
@@ -170,6 +181,8 @@ Fix misspelling word and don't leave insert mode.
 | `<leader>gt` | Git Toggle deleted lines      | **n**        |
 | `vih`        | Visual Select Hunk            | **n**        |
 
+# Tabbar
+
 ## [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)
 
 | Keystrokes        | Description               | Mode  |
@@ -190,6 +203,8 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>b7`       | Go to Buffer 7            | **n** |
 | `<Space>b8`       | Go to Buffer 8            | **n** |
 | `<Space>b9`       | Go to Buffer 9            | **n** |
+
+# Commenting
 
 ## [Comment.nvim](https://github.com/numToStr/Comment.nvim)
 
@@ -212,12 +227,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ca` | Comment Box Auto    | **n** |
 | `<Leader>cl` | Comment Box Catalog | **n** |
 
-## [comment-frame](https://github.com/s1n7ax/nvim-comment-frame)
-
-| Keystrokes   | Description          | Mode  |
-| ------------ | -------------------- | ----- |
-| `<Leader>cf` | Single Comment Frame | **n** |
-| `<Leader>cm` | Multi Comment Frame  | **n** |
+# Motion
 
 ## [flash.nvim](https://github.com/folke/flash.nvim.git)
 
@@ -232,7 +242,6 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>v` | Flash to select node with Treesitter | **n**               |
 | `<C-s>`    | Toggle Flash Search                  | **c**               |
 
-
 ## [hop.nvim](https://github.com/phaazon/hop.nvim)
 
 | Keystrokes       | Description  | Mode  |
@@ -244,6 +253,26 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>h2`     | Hop 2 Chars  | **n** |
 | `<Leader>hc`     | Hop Vertical | **n** |
 
+## [nvim-surround](https://github.com/kylechui/nvim-surround)
+
+| Keystrokes         | Description                  | Mode  |
+| ------------------ | ---------------------------- | ----- |
+| `ys{motion}{char}` | Surround in Normal Mode      | **n** |
+| `S<char>`          | Surround in Visual Mode      | **v** |
+| `cs<from><to>`     | Change surrounding           | **n** |
+| `ds<char>`         | Delete surrounding           | **n** |
+| `csq`              | Change surrounding quotes    | **n** |
+| `<C-g>s`           | Add surround in insert mode  | **i** |
+| `yss`              | Add surround in current line | **n** |
+
+## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
+
+| Keystrokes | Description          | Mode  |
+| ---------- | -------------------- | ----- |
+| `vm`       | Visual select region | **n** |
+
+# Package manager
+
 ## [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 | Keystrokes   | Description             | Mode  |
@@ -252,7 +281,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ls` | Sync plugins with lazy  | **n** |
 | `<Leader>lc` | Check plugins with lazy | **n** |
 
-
+# File browser
 
 ## [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 
@@ -262,6 +291,14 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>e`  | Neotree Float Filesystem | **n** |
 | `<Leader>b`  | Neotree Float Buffers    | **n** |
 
+# Messages
+
+## Open messages
+
+| Keystrokes   | Description    | Mode  |
+| ------------ | -------------- | ----- |
+| `<Leader>mm` | Open Messages  | **n** |
+
 ## [noice.nvim](https://github.com/folke/noice.nvim)
 
 | Keystrokes  | Description     | Mode  |
@@ -270,6 +307,8 @@ Fix misspelling word and don't leave insert mode.
 | `<Space>nd` | Noice Dismiss   | **n** |
 | `<Space>nl` | Noice Last      | **n** |
 | `<Space>nt` | Noice Telescope | **n** |
+
+# DAP
 
 ## [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 
@@ -286,23 +325,15 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>dt`  | Dap Terminate              | **n** |
 | `<Leader>du`  | DAP UI Toggle              | **n** |
 
-## [nvim-surround](https://github.com/kylechui/nvim-surround)
-
-| Keystrokes         | Description                  | Mode  |
-| ------------------ | ---------------------------- | ----- |
-| `ys{motion}{char}` | Surround in Normal Mode      | **n** |
-| `S<char>`          | Surround in Visual Mode      | **v** |
-| `cs<from><to>`     | Change surrounding           | **n** |
-| `ds<char>`         | Delete surrounding           | **n** |
-| `csq`              | Change surrounding quotes    | **n** |
-| `<C-g>s`           | Add surround in insert mode  | **i** |
-| `yss`              | Add surround in current line | **n** |
+# Search and replace
 
 ## [ssr.nvim](https://github.com/cshuaimin/ssr.nvim)
 
 | Keystrokes  | Description                        | Mode         |
 | ----------- | ---------------------------------- | ------------ |
 | `<Leader>r` | Search and Replace with Treesitter | **n**, **x** |
+
+# Telescope
 
 ## [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 
@@ -329,30 +360,13 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>fy` | Find Yanks                   | **n** |
 | `<Leader>fz` | Change Directory with Zoxide | **n** |
 
-## [trouble.nvim](https://github.com/folke/trouble.nvim)
-
-| Keystrokes   | Description                   | Mode  |
-| ------------ | ----------------------------- | ----- |
-| `<Leader>xx` | Trouble Toggle                | **n** |
-| `gr`         | LSP Reference                 | **n** |
-| `<Leader>xw` | Trouble Workspace Diagnostics | **n** |
-| `<Leader>xd` | Trouble Document Diagnostics  | **n** |
-| `<Leader>xl` | Trouble Location List         | **n** |
-| `<Leader>xq` | Trouble Quickfix              | **n** |
+# Editing
 
 ## [nvim-toggler](https://github.com/nguyenvukhang/nvim-toggler)
 
 | Keystrokes  | Description | Mode         |
 | ----------- | ----------- | ------------ |
 | `<Leader>w` | Toggle Word | **n**, **v** |
-
-## [nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper)
-
-Visual select region with labels.
-
-| Keystrokes | Description          | Mode  |
-| ---------- | -------------------- | ----- |
-| `vm`       | Visual select region | **n** |
 
 ## [vim-visual-multi](https://github.com/mg979/vim-visual-multi)
 
@@ -364,6 +378,31 @@ Visual select region with labels.
 | `q`        | Quit selection      | **n** |
 | `<C-UP>`   | Create cursors up   | **n** |
 | `<C-DOWN>` | Create cursors down | **n** |
+
+## [yanky.nvim](https://github.com/gbprod/yanky.nvim)
+
+| Keystrokes  | Description                           | Mode         |
+| ----------- | ------------------------------------- | ------------ |
+| `<Leader>p` | Paste from yanky                      | **n**        |
+| `y`         | Yank text                             | **n**, **x** |
+| `p`         | Put yanked text after cursor          | **n**, **x** |
+| `P`         | Put yanked text before cursor         | **n**, **x** |
+| `gp`        | Put yanked text after selection       | **n**, **x** |
+| `gP`        | Put yanked text before selection      | **n**, **x** |
+| `<RIGHT>y`  | Cycle forward through yank history    | **n**        |
+| `<LEFT>y`   | Cycle backward through yank history   | **n**        |
+| `<RIGHT>p`  | Put indented after cursor (linewise)  | **n**        |
+| `<LEFT>p`   | Put indented before cursor (linewise) | **n**        |
+| `<RIGHT>P`  | Put indented after cursor (linewise)  | **n**        |
+| `<LEFT>P`   | Put indented before cursor (linewise) | **n**        |
+| `>p`        | Put and indent right                  | **n**        |
+| `<p`        | Put and indent left                   | **n**        |
+| `>P`        | Put before and indent right           | **n**        |
+| `<P`        | Put before and indent left            | **n**        |
+| `=p`        | Put after applying a filter           | **n**        |
+| `=P`        | Put before applying a filter          | **n**        |
+
+# LaTex
 
 ## [vimtex](https://github.com/lervag/vimtex)
 
@@ -388,28 +427,7 @@ Visual select region with labels.
 | `]*`       | Move between comments forwards           | **n** |
 | `%`        | Move between matching delimiters         | **n** |
 
-## [yanky.nvim](https://github.com/gbprod/yanky.nvim)
-
-| Keystrokes  | Description                           | Mode         |
-| ----------- | ------------------------------------- | ------------ |
-| `<Leader>p` | Paste from yanky                      | **n**        |
-| `y`         | Yank text                             | **n**, **x** |
-| `p`         | Put yanked text after cursor          | **n**, **x** |
-| `P`         | Put yanked text before cursor         | **n**, **x** |
-| `gp`        | Put yanked text after selection       | **n**, **x** |
-| `gP`        | Put yanked text before selection      | **n**, **x** |
-| `<RIGHT>y`  | Cycle forward through yank history    | **n**        |
-| `<LEFT>y`   | Cycle backward through yank history   | **n**        |
-| `<RIGHT>p`  | Put indented after cursor (linewise)  | **n**        |
-| `<LEFT>p`   | Put indented before cursor (linewise) | **n**        |
-| `<RIGHT>P`  | Put indented after cursor (linewise)  | **n**        |
-| `<LEFT>P`   | Put indented before cursor (linewise) | **n**        |
-| `>p`        | Put and indent right                  | **n**        |
-| `<p`        | Put and indent left                   | **n**        |
-| `>P`        | Put before and indent right           | **n**        |
-| `<P`        | Put before and indent left            | **n**        |
-| `=p`        | Put after applying a filter           | **n**        |
-| `=P`        | Put before applying a filter          | **n**        |
+# Other
 
 ## [zen-mode.nvim](https://github.com/folke/zen-mode.nvim)
 
