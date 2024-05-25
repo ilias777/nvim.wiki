@@ -20,7 +20,7 @@ When installing a plugins, set your keybindings in the `keys` table.
     cmd = { 'CBcatalog', 'CBcbox' },
     keys = {
         { '<leader>cb', '<cmd>CBcbox<cr>', desc = 'Comment Box' },
-        { '<leader>cc', '<cmd>CBcatalog<cr>', desc = 'Comment Box Catalog' },
+        { '<leader>cl', '<cmd>CBcatalog<cr>', desc = 'Comment Box Catalog' },
     },
 }
 ```
