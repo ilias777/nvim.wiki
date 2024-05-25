@@ -7,8 +7,6 @@
 
 ### Exit from insert mode
 
-If you are in insert mode, press `kj` to exit and go to normal mode.
-
 | Keystrokes | Description                | Mode  |
 | ---------- | -------------------------- | ----- |
 | `kj`       | Fast exit from insert mode | **i** |
