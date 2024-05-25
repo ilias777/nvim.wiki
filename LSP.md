@@ -133,6 +133,5 @@ end
 Here you can change the keymap as you like.
 
 > [!NOTE]
-> In this configuration the `Leader` key is `,`.
-> 
+> In this configuration the `Leader` key is `,`.\n
 > If your `Leader` key is `Space`, then change it to `<Leader>ih`.
