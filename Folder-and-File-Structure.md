@@ -3,24 +3,27 @@
 ```shell
 ~/.config/nvim
 │
-├── lua                         # LUA FOLDER
+├── lua                                  # LUA FOLDER
 │   ├── core
-│   │   ├── autocommands.lua    # File to store all the autocommands
-│   │   ├── usercommands.lua    # File to store all the usercommands
-│   │   ├── keymaps.lua         # Keybindings
-│   │   └── options.lua         # All Neovim options
+│   │   ├── autocommands.lua             # File to store all the autocommands
+│   │   ├── usercommands.lua             # File to store all the usercommands
+│   │   ├── keymaps.lua                  # Keybindings
+│   │   └── options.lua                  # All Neovim options
 │   └── plugins
-│       ├── init.lua            # Many plugins in one file
-│       ├── plugin_1.lua        # One or more plugins in one file
-│       ├── plugin_2.lua        # One or more plugins in one file
+│       ├── lsp                          # LSP related plugins folder
+│       │   ├── lsp-config.lua           # nvim-lspconfig plugin
+│       │   └── other-lsp-plugins.lua    # Other lsp related plugins
+│       ├── init.lua                     # Many plugins in one file
+│       ├── plugin_1.lua                 # One or more plugins in one file
+│       ├── plugin_2.lua                 # One or more plugins in one file
 │       ├── **
 │       └── plugin_xx.lua
 ├── snippets
-│   ├── javaspript.lua          # JavaScript snippets
-│   └── lua.lua                 # Lua snippets
+│   ├── javaspript.lua                   # JavaScript snippets
+│   └── lua.lua                          # Lua snippets
 ├── ftplugin
-│   └── java.lua                # Java configuration
-└── init.lua                    # Main file
+│   └── java.lua                         # Java configuration
+└── init.lua                             # Main file
 ```
 
 # Understanding the file tree
@@ -97,6 +100,12 @@ Then you have to install the plugin with Lazy.nvim. Just open Lazy with the comm
 
 - See how to install plugins with lazy.nvim &rarr; [here](https://github.com/folke/lazy.nvim#examples)
 - See the commands and usage for Lazy.nvim &rarr; [here](https://github.com/folke/lazy.nvim#-usage)
+
+## `./lua/plugins/lsp` Folder
+
+Here are all the LSP related plugins, like [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig), [trouble.nvim](https://github.com/folke/trouble.nvim?tab=readme-ov-file) and more.
+
+**Lazy.nvim loads also every file in this directory.**
 
 ## `./lua/snippets/` Folder
 
