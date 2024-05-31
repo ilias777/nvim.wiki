@@ -434,3 +434,9 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes  | Description | Mode  |
 | ----------- | ----------- | ----- |
 | `<Leader>z` | Zen Mode    | **n** |
+
+## [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context)
+
+| Keystrokes   | Description    | Mode  |
+| ------------ | -------------- | ----- |
+| `<Leader>ct` | Context Toggle | **n** |
