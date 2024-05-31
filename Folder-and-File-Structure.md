@@ -105,7 +105,11 @@ Then you have to install the plugin with Lazy.nvim. Just open Lazy with the comm
 
 Here are all the LSP related plugins, like [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig), [trouble.nvim](https://github.com/folke/trouble.nvim?tab=readme-ov-file) and more.
 
-**Lazy.nvim loads also every file in this directory.**
+**Lazy.nvim loads also every file in this directory, because of this option:**
+
+```lua
+require('lazy').setup({ { import = 'plugins' }, { import = 'plugins.lsp' } }, opts)
+```
 
 ## `./lua/snippets/` Folder
 
