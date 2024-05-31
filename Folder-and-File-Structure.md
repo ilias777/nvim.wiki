@@ -11,7 +11,7 @@
 │   │   └── options.lua                  # All Neovim options
 │   └── plugins
 │       ├── lsp                          # LSP related plugins folder
-│       │   ├── lsp-config.lua           # nvim-lspconfig plugin
+│       │   ├── lsp-config.lua           # nvim-lspconfig
 │       │   └── other-lsp-plugins.lua    # Other lsp related plugins
 │       ├── init.lua                     # Many plugins in one file
 │       ├── plugin_1.lua                 # One or more plugins in one file
