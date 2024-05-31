@@ -10,7 +10,7 @@
 │   │   ├── keymaps.lua                  # Keybindings
 │   │   └── options.lua                  # All Neovim options
 │   └── plugins
-│       ├── lsp                          # LSP related plugins folder
+│       ├── lsp                          # LSP RELATED PLUGINS FOLDER
 │       │   ├── lsp-config.lua           # nvim-lspconfig
 │       │   └── other-lsp-plugins.lua    # Other lsp related plugins
 │       ├── init.lua                     # Many plugins in one file
