@@ -131,15 +131,21 @@ Fix misspelling word and don't leave insert mode.
 
 ## [trouble.nvim](https://github.com/folke/trouble.nvim)
 
-| Keystrokes   | Description                   | Mode  |
-| ------------ | ----------------------------- | ----- |
-| `<Leader>xx` | Trouble Diagnostics           | **n** |
-| `<Leader>xX` | Trouble Buffer Diagnostics    | **n** |
-| `<Leader>xs` | Trouble Symbols               | **n** |
-| `<Leader>xr` | Trouble LSP Definitions       | **n** |
-| `<Leader>xl` | Trouble Location List         | **n** |
-| `<Leader>xq` | Trouble Quickfix              | **n** |
-| `<Leader>xt` | Trouble Todo                  | **n** |
+| Keystrokes  | Description                | Mode  |
+| ----------- | -------------------------- | ----- |
+| `<Space>xx` | Trouble Diagnostics        | **n** |
+| `<Space>xX` | Trouble Buffer Diagnostics | **n** |
+| `<Space>xs` | Trouble Symbols            | **n** |
+| `<Space>xr` | Trouble LSP Definitions    | **n** |
+| `<Space>xl` | Trouble Location List      | **n** |
+| `<Space>xq` | Trouble Quickfix           | **n** |
+| `<Space>xt` | Trouble Todo               | **n** |
+
+## Inlay hints
+
+| Keystrokes  | Description        | Mode  |
+| ----------- | ------------------ | ----- |
+| `<Space>ih` | Toggle Inlay Hints | **n** |
 
 # Git
 
