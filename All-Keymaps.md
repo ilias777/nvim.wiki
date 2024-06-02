@@ -133,12 +133,13 @@ Fix misspelling word and don't leave insert mode.
 
 | Keystrokes   | Description                   | Mode  |
 | ------------ | ----------------------------- | ----- |
-| `<Leader>xx` | Trouble Toggle                | **n** |
-| `gr`         | LSP Reference                 | **n** |
-| `<Leader>xw` | Trouble Workspace Diagnostics | **n** |
-| `<Leader>xd` | Trouble Document Diagnostics  | **n** |
+| `<Leader>xx` | Trouble Diagnostics           | **n** |
+| `<Leader>xX` | Trouble Buffer Diagnostics    | **n** |
+| `<Leader>xs` | Trouble Symbols               | **n** |
+| `<Leader>xr` | Trouble LSP Definitions       | **n** |
 | `<Leader>xl` | Trouble Location List         | **n** |
 | `<Leader>xq` | Trouble Quickfix              | **n** |
+| `<Leader>xt` | Trouble Todo                  | **n** |
 
 # Git
 
