@@ -458,3 +458,15 @@ Fix misspelling word and don't leave insert mode.
 | Keystrokes   | Description    | Mode  |
 | ------------ | -------------- | ----- |
 | `<Leader>ct` | Context Toggle | **n** |
+
+## [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context)
+
+| Keystrokes   | Description    | Mode  |
+| ------------ | -------------- | ----- |
+| `<Leader>ct` | Context Toggle | **n** |
+
+## [ccc.nvim](https://github.com/uga-rosa/ccc.nvim)
+
+| Keystrokes   | Description  | Mode  |
+| ------------ | ------------ | ----- |
+| `<Leader>cc` | Color Picker | **n** |
