@@ -221,6 +221,14 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>ca` | Comment Box Auto    | **n** |
 | `<Leader>cl` | Comment Box Catalog | **n** |
 
+## [todo-comments.nvim](https://github.com/folke/todo-comments.nvim)
+
+| Keystrokes   | Description    | Mode  |
+| ------------ | -------------- | ----- |
+| `<Leader>tq` | Todo QuickFix  | **n** |
+| `<Leader>tl` | Todo LocList   | **n** |
+| `<Leader>ts` | Todo Telescope | **n** |
+
 # Motion
 
 ## [flash.nvim](https://github.com/folke/flash.nvim.git)
@@ -354,6 +362,7 @@ Fix misspelling word and don't leave insert mode.
 | `<Leader>fm` | Find Heading                 | **n** |
 | `<Leader>fo` | Find Old Files               | **n** |
 | `<Leader>fp` | Find Spell Suggest           | **n** |
+| `<Leader>fq` | Find QuickFix                | **n** |
 | `<Leader>fr` | Grep String Under Cursor     | **n** |
 | `<Leader>fs` | Find Symbols                 | **n** |
 | `<Leader>ft` | Find Git Files               | **n** |
@@ -427,6 +436,14 @@ Fix misspelling word and don't leave insert mode.
 | `[*`       | Move between comments backward           | **n** |
 | `]*`       | Move between comments forwards           | **n** |
 | `%`        | Move between matching delimiters         | **n** |
+
+# Terminal
+
+## [ToggleTerm](https://github.com/akinsho/toggleterm.nvim)
+
+| Keystrokes   | Description | Mode  |
+| ------------ | ----------- | ----- |
+| `<Leader>tt` | ToggleTerm  | **n** |
 
 # Other
 
