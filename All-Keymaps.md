@@ -88,21 +88,22 @@ Fix misspelling word and don't leave insert mode.
 
 ## [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
-| Keystrokes       | Description                  | Mode  |
-| ---------------- | ---------------------------- | ----- |
-| `gD`             | Go to Declaration            | **n** |
-| `gd`             | Go to Definition             | **n** |
-| `K`              | Hover                        | **n** |
-| `gI`             | Go to Implementation         | **n** |
-| `<Leader>k`      | Signature Help               | **n** |
-| `<Space>wa`      | Add workspace folder         | **n** |
-| `<Space>wr`      | Remove workspace folder      | **n** |
-| `<Space>wl`      | List workspace folders       | **n** |
-| `<Space>D`       | Type Definition              | **n** |
-| `<Space>rn`      | Rename with LSP              | **n** |
-| `<Space>ca`      | Code Action LSP              | **n** |
-| `gR`             | Go to Reference              | **n** |
-| `<Space>f`       | Formatting                   | **n** |
+| Keystrokes       | Description                  | Mode         |
+| ---------------- | ---------------------------- | ------------ |
+| `K`              | Hover                        | **n**        |
+| `gra`            | Code Actions                 | **n**, **v** |
+| `grn`            | Rename                       | **n**        |
+| `grr`            | References                   | **n**        |
+| `grd`            | Go to Definition             | **n**        |
+| `grD`            | Go to Declaration            | **n**        |
+| `gri`            | Go to Implementation         | **n**        |
+| `grf`            | Formatting                   | **n**        |
+| `grk`            | Signature Help               | **n**        |
+| `grs`            | Document Symbols             | **n**        |
+| `grt`            | Type Definition              | **n**        |
+| `grwa`           | Add workspace folder         | **n**        |
+| `grwr`           | Remove workspace folder      | **n**        |
+| `grwl`           | List workspace folders       | **n**        |
 | `<Space>d`       | Open Diagnostic Window       | **n** |
 | `<Space><LEFT>`  | Previous Diagnostic          | **n** |
 | `<Space><RIGHT>` | Next Diagnostic              | **n** |
