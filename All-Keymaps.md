@@ -86,6 +86,8 @@ Fix misspelling word and don't leave insert mode.
 
 # LSP Keymaps
 
+All lsp keymaps starts with `gr` expept `K`.
+
 ## [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
 | Keystrokes       | Description                  | Mode         |
