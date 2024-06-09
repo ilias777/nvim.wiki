@@ -67,10 +67,10 @@ Fix misspelling word and don't leave insert mode.
 
 ## Add blank line below or above without leaving normal mode
 
-| Keystrokes       | Description           | Mode  |
-| ---------------- | --------------------- | ----- |
-| `<Space><Up>`    | Open blank line below | **n** |
-| `<Leader><Down>` | Open blank line above | **n** |
+| Keystrokes              | Description           | Mode  |
+| ----------------------- | --------------------- | ----- |
+| `{count}<Space><Up>`    | Open blank line below | **n** |
+| `{count}<Leader><Down>` | Open blank line above | **n** |
 
 ## Add a new file
 
