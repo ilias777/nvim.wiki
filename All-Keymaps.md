@@ -98,6 +98,11 @@ All lsp keymaps starts with `gr` expept `K`.
 | `grwa`           | Add workspace folder         | **n**        |
 | `grwr`           | Remove workspace folder      | **n**        |
 | `grwl`           | List workspace folders       | **n**        |
+
+Diagnostics
+
+| Keystrokes       | Description                       | Mode  |
+| ---------------- | --------------------------------- | ----- |
 | `<Space>d`       | Open Diagnostic Window       | **n** |
 | `<Space><LEFT>`  | Previous Diagnostic          | **n** |
 | `<Space><RIGHT>` | Next Diagnostic              | **n** |
