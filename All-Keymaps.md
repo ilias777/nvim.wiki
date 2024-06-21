@@ -9,14 +9,6 @@
 | ---------- | -------------------------- | ----- |
 | `kj`       | Fast exit from insert mode | **i** |
 
-## Spelling
-
-Fix misspelling word and don't leave insert mode.
-
-| Keystrokes | Description                          | Mode  |
-| ---------- | ------------------------------------ | ----- |
-| `<C-l>`    | For correcting a word in insert mode | **i** |
-
 ## Buffer
 
 | Keystrokes  | Description   | Mode  |
