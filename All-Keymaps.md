@@ -43,14 +43,14 @@
 | `<C-k>`    | Move multiple lines up in visual selection   | **v** |
 | `<C-j>`    | Move multiple lines down in visual selection | **v** |
 
-## Indent lines in visual selection
+## Indent lines in visual selection and in normal mode
 
-| Keystrokes | Description               | Mode  |
-| ---------- | ------------------------- | ----- |
-| `<`        | Indent lines to the left  | **v** |
-| `>`        | Indent lines to the right | **v** |
+| Keystrokes | Description               | Mode         |
+| ---------- | ------------------------- | ------------ |
+| `<`        | Indent lines to the left  | **i**, **v** |
+| `>`        | Indent lines to the right | **i**, **v** |
 
-## Jump to Beginn / End of Line and go to insert mode
+## Jump to Beginn / End of Line and still stay in insert mode
 
 | Keystrokes | Description                           | Mode  |
 | ---------- | ------------------------------------- | ----- |
