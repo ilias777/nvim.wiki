@@ -252,14 +252,19 @@ Diagnostics
 
 ## [hop.nvim](https://github.com/phaazon/hop.nvim)
 
-| Keystrokes       | Description  | Mode  |
-| ---------------- | ------------ | ----- |
-| `<Space><Space>` | Hop Word     | **n** |
-| `<Leader>hh`     | Hop Anywhere | **n** |
-| `<Leader>hl`     | Hop Line     | **n** |
-| `<Leader>h1`     | Hop 1 Char   | **n** |
-| `<Leader>h2`     | Hop 2 Chars  | **n** |
-| `<Leader>hc`     | Hop Vertical | **n** |
+| Keystrokes       | Description   | Mode  |
+| ---------------- | ------------- | ----- |
+| `<Space><Space>` | Hop Word      | **n** |
+| `<Leader>ha`     | Hop Anywhere  | **n** |
+| `<Leader>hc`     | Hop CamelCase | **n** |
+| `<Leader>hh`     | Hop Pattern   | **n** |
+| `<Leader>hl`     | Hop Line      | **n** |
+| `<Leader>hn`     | Hop Nodes     | **n** |
+| `<Leader>hp`     | Hop Paste     | **n** |
+| `<Leader>hv`     | Hop Vertical  | **n** |
+| `<Leader>hy`     | Hop Yank      | **n** |
+| `<Leader>h1`     | Hop 1 Char    | **n** |
+| `<Leader>h2`     | Hop 2 Chars   | **n** |
 
 ## [nvim-surround](https://github.com/kylechui/nvim-surround)
 
