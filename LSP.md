@@ -72,7 +72,7 @@ Then you have to enable the inlay hints in each language server configuration.
 
 ```json
 {
-    "hint.enable": true,
+  "hint.enable": true,
 }
 ```
 
