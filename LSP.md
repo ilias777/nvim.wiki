@@ -46,7 +46,7 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 ## Enable inlay hints
 
-Inside the `LspAttach` autocommand in the `./lua/plugins/lsp/lsp-config.lua` file, is this if block:
+Inside the `LspAttach` autocommand in the `./lua/plugins/lsp/lsp-config.lua` file, is this code:
 
 ```lua
 local client = vim.lsp.get_client_by_id(ev.data.client_id)
