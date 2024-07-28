@@ -68,7 +68,7 @@ Then you have to enable the inlay hints in each language server configuration.
 >[!NOTE]
 > This Neovim configuration has already enabled inlay hints for Lua and JavaScript.
 
-### Inlay hints for Lua enabled in `.luarc.json` file
+### Inlay hints for Lua are enabled in `.luarc.json` file
 
 ```json
 {
