@@ -10,7 +10,7 @@ Just enter the command `:Mason` and search for the language server that you want
 
 **Second step:**
 
-Go to the `./lua/plugins/lspconf/lsp-config.lua` file.
+Go to the `./lua/plugins/lsp/lsp-config.lua` file.
 
 In the bottom of the file put the settings to initialize the language server.
 
@@ -32,7 +32,7 @@ Open `:Mason`. Go to your installed server that your want to remove and press `X
 
 **Second step:**
 
-Go to `./lua/plugins/lspconf/lsp-config.lua` and remove or comment the specific language server configuration.
+Go to `./lua/plugins/lsp/lsp-config.lua` and remove or comment the specific language server configuration.
 
 ```lua
 -- lspconfig.rust_analyzer.setup({
@@ -46,10 +46,9 @@ Make sure the the language server is not listen in the `ensure_installed` table 
 
 ## Enable inlay hints
 
-Inside the `LspAttach` autocommand in the `./lua/plugins/lspconf/lsp-config.lua` file, is this if block:
+Inside the `LspAttach` autocommand in the `./lua/plugins/lsp/lsp-config.lua` file, is this if block:
 
 ```lua
--- Inlay Hints
 local client = vim.lsp.get_client_by_id(ev.data.client_id)
 if client.server_capabilities.inlayHintProvider then
     vim.lsp.inlay_hint.enable(true)
@@ -69,14 +68,12 @@ Then you have to enable the inlay hints in each language server configuration.
 >[!NOTE]
 > This Neovim configuration has already enabled inlay hints for Lua and JavaScript.
 
-### Inlay hints for Lua
+### Inlay hints for Lua enabled in `.luarc.json` file
 
-```lua
-lspconfig.lua_ls.setup({
-    hint = {
-        enable = true,
-    }
-})
+```json
+{
+    "hint.enable": true,
+}
 ```
 
 ### Inlay hints for JavaScript
